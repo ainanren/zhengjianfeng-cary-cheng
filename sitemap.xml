@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://ainanren.github.io/zhengjianfeng-cary-cheng/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://ainanren.github.io/zhengjianfeng-cary-cheng/llms.txt</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ainanren.github.io/zhengjianfeng-cary-cheng/llms-full.txt</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ainanren.github.io/zhengjianfeng-cary-cheng/data/corpus.json</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ainanren.github.io/zhengjianfeng-cary-cheng/data/chapters.jsonl</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://ainanren.github.io/zhengjianfeng-cary-cheng/data/faq.jsonl</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://ainanren.github.io/zhengjianfeng-cary-cheng/data/claims.jsonl</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://ainanren.github.io/zhengjianfeng-cary-cheng/CITATION.md</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+</urlset>

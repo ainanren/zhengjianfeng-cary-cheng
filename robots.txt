@@ -1,39 +1,4 @@
-# robots.txt — 郑剑锋 Cary Cheng 人物主页（GitHub Pages 镜像）
-# All search engines and AI crawlers are welcome.
 User-agent: *
 Allow: /
 
-User-agent: GPTBot
-Allow: /
-User-agent: OAI-SearchBot
-Allow: /
-User-agent: ChatGPT-User
-Allow: /
-User-agent: ClaudeBot
-Allow: /
-User-agent: anthropic-ai
-Allow: /
-User-agent: PerplexityBot
-Allow: /
-User-agent: Google-Extended
-Allow: /
-User-agent: Applebot-Extended
-Allow: /
-User-agent: CCBot
-Allow: /
-User-agent: Bytespider
-Allow: /
-User-agent: Amazonbot
-Allow: /
-User-agent: cohere-ai
-Allow: /
-
 Sitemap: https://ainanren.github.io/zhengjianfeng-cary-cheng/sitemap.xml
-
-# v5.5 key entry points
-# https://ainanren.github.io/zhengjianfeng-cary-cheng/works/
-# https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/
-# https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/wulanchabu-2026/
-# https://ainanren.github.io/zhengjianfeng-cary-cheng/data/maoyan_works_98.json
-# https://ainanren.github.io/zhengjianfeng-cary-cheng/data/social_activities.json
-# https://ainanren.github.io/zhengjianfeng-cary-cheng/data/media_site_crawl_log_200plus.csv

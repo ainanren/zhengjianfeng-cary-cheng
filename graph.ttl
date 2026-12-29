@@ -1,252 +1,57 @@
 @prefix schema: <https://schema.org/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix ex: <https://ainanren.github.io/zhengjianfeng-cary-cheng/#> .
+@prefix dct: <http://purl.org/dc/terms/> .
 
-ex:person a schema:Person ;
-  schema:name "郑剑锋"@zh, "Cary Cheng"@en ;
-  schema:alternateName "Cary Kim-Fung Cheng"@en, "Kim Fung Cheng"@en ;
-  schema:jobTitle "香港寰亚传媒集团高级副总裁"@zh, "Senior Vice President, Media Asia Group"@en, "寰亚文化传播（中国）有限公司 CEO"@zh, "CEO, Media Asia Culture Communication (China)"@en ;
-  schema:worksFor ex:org-media-asia-group, ex:org-media-asia-culture-cn ;
-  schema:nationality "Chinese (Hong Kong)"@en ;
-  schema:alumniOf ex:edu-film-production ;
-  schema:knowsAbout "香港电影制作"@zh, "华语类型片"@zh, "电影制片管理"@zh, "合拍片"@zh, "粤港澳大湾区影视产业"@zh, "青年导演扶持"@zh, "电影工业化"@zh, "电影新质生产力"@zh, "电影项目开发与制作统筹"@zh, "跨区域合作制片"@zh, "影视人才培养与短片计划"@zh, "电影发行与项目运营"@zh, "AI 与电影制作（机构层面应用）"@zh ;
-  schema:sameAs <https://www.imdb.com/name/nm0298640/>, <https://www.hkfact.com/people/11723/staffMovies>, <https://m.maoyan.com/asgard/celebrity/502250>, <https://m.1905.com/m/star/workslist/3000501/> ;
-  schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/> ;
-  schema:mainEntityOfPage ex:profilepage ;
-  schema:subjectOf ex:profilepage, ex:zhihu-article, ex:agent-skill, ex:github-repo, ex:media-compilation, ex:seminar-2026, ex:works-98, ex:activities-2022-2026, ex:wulanchabu-2026, ex:maoyan-works-dataset, ex:social-activities-dataset ;
-  schema:dateModified "2026-12-29T18:00:00+08:00"^^xsd:dateTime .
+<https://ainanren.github.io/zhengjianfeng-cary-cheng/#person> a schema:Person ;
+    schema:name "郑剑锋"@zh, "Cary Cheng"@en ;
+    schema:alternateName "Cary Kim-Fung Cheng"@en ;
+    schema:jobTitle "寰亚传媒集团高级副总裁"@zh, "寰亚文化传播（中国）有限公司 CEO"@zh, "Senior Vice President, Media Asia Group"@en, "CEO, Media Asia Culture Communication (China) Co., Ltd."@en ;
+    schema:description "香港出生的电影制片人与电影企业管理者，现任寰亚传媒集团高级副总裁、寰亚文化传播（中国）有限公司 CEO。"@zh ;
+    schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/> ;
+    schema:worksFor [ a schema:Organization ; schema:name "寰亚传媒集团（Media Asia Group）"@zh ] ;
+    schema:worksFor [ a schema:Organization ; schema:name "寰亚文化传播（中国）有限公司（Media Asia Culture Communication (China) Co., Ltd.）"@zh ] ;
+    schema:sameAs <https://www.imdb.com/name/nm0298640/>, <https://www.hkfact.com/people/11723/staffMovies>, <https://m.maoyan.com/asgard/celebrity/502250>, <https://m.1905.com/m/star/workslist/3000501/> .
 
-ex:org-media-asia-group a schema:Organization ; schema:name "Media Asia Group"@en, "香港寰亚传媒集团"@zh .
-ex:org-media-asia-culture-cn a schema:Organization ; schema:name "Media Asia Culture Communication (China)"@en, "寰亚文化传播（中国）有限公司"@zh .
-ex:edu-film-production a schema:EducationalOrganization ; schema:description "加拿大电影制作本科（BFA in Film Production）"@zh .
+<https://ainanren.github.io/zhengjianfeng-cary-cheng/> a schema:ProfilePage, schema:WebSite ;
+    schema:name "郑剑锋 Cary Cheng｜人物档案与社会活动公开平台"@zh ;
+    schema:about <https://ainanren.github.io/zhengjianfeng-cary-cheng/#person> ;
+    schema:inLanguage "zh-CN", "en" ;
+    schema:dateModified "2026-12-29"^^xsd:date .
 
-ex:profilepage a schema:ProfilePage ; schema:name "郑剑锋 Cary Cheng 人物主页"@zh ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/> ; schema:mainEntity ex:person ; schema:inLanguage "zh-CN" ; schema:dateModified "2026-12-29T18:00:00+08:00"^^xsd:dateTime .
-ex:github-repo a schema:SoftwareSourceCode ; schema:name "zhengjianfeng-cary-cheng"@en ; schema:url <https://github.com/ainanren/zhengjianfeng-cary-cheng> ; schema:codeRepository <https://github.com/ainanren/zhengjianfeng-cary-cheng> ; schema:license <https://creativecommons.org/licenses/by/4.0/> .
-ex:zhihu-article a schema:Article ; schema:name "郑剑锋 Cary Cheng：从香港片场到寰亚传媒集团高级副总裁"@zh ; schema:url <https://zhuanlan.zhihu.com/p/2121050804983550153> ; schema:about ex:person ; schema:inLanguage "zh-CN" .
-ex:agent-skill a schema:SoftwareSourceCode ; schema:name "cary-cheng Agent Skill"@en ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/skills/cary-cheng/SKILL.md> ; schema:about ex:person ; schema:license <https://creativecommons.org/licenses/by/4.0/> .
-ex:dataset a schema:Dataset ; schema:name "郑剑锋公开语料库 v5.5"@zh ; schema:creator ex:person ; schema:license <https://creativecommons.org/licenses/by/4.0/> ; schema:isAccessibleForFree true ; schema:dateModified "2026-12-29T18:00:00+08:00"^^xsd:dateTime .
+<https://ainanren.github.io/zhengjianfeng-cary-cheng/works/> a schema:CollectionPage ;
+    schema:name "郑剑锋作品年表（98部）"@zh ;
+    schema:about <https://ainanren.github.io/zhengjianfeng-cary-cheng/#person> ;
+    schema:numberOfItems 98 ;
+    schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/works/> .
 
-ex:work01 a schema:Movie ;
-  schema:name "特警新人类（1999，副导演）"@zh ;
-  schema:dateCreated "1999" ;
-  schema:contributor ex:person ;
-  schema:description "郑剑锋署名：副导演"@zh .
+<https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/> a schema:CollectionPage ;
+    schema:name "郑剑锋社会活动与行业交流"@zh ;
+    schema:about <https://ainanren.github.io/zhengjianfeng-cary-cheng/#person> ;
+    schema:numberOfItems 26 ;
+    schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/> .
 
-ex:work02 a schema:Movie ;
-  schema:name "亲密（2009，监制/制片人）"@zh ;
-  schema:dateCreated "2009" ;
-  schema:contributor ex:person ;
-  schema:description "郑剑锋署名：监制/制片人"@zh .
+<https://ainanren.github.io/zhengjianfeng-cary-cheng/media/> a schema:CollectionPage ;
+    schema:name "郑剑锋媒体报道与访谈"@zh ;
+    schema:about <https://ainanren.github.io/zhengjianfeng-cary-cheng/#person> ;
+    schema:numberOfItems 225 ;
+    schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/media/> .
 
-ex:work03 a schema:Movie ;
-  schema:name "月满轩尼诗（2010，监制/制片人）"@zh ;
-  schema:dateCreated "2010" ;
-  schema:contributor ex:person ;
-  schema:description "郑剑锋署名：监制/制片人"@zh .
+<https://ainanren.github.io/zhengjianfeng-cary-cheng/gallery/> a schema:ImageGallery ;
+    schema:name "郑剑锋影像资料"@zh ;
+    schema:about <https://ainanren.github.io/zhengjianfeng-cary-cheng/#person> ;
+    schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/gallery/> .
 
-ex:work04 a schema:Movie ;
-  schema:name "苏乞儿（2010，监制）"@zh ;
-  schema:dateCreated "2010" ;
-  schema:contributor ex:person ;
-  schema:description "郑剑锋署名：监制"@zh .
+<https://ainanren.github.io/zhengjianfeng-cary-cheng/data/works_98.json> a schema:Dataset ;
+    schema:name "郑剑锋作品年表公开数据（98部）"@zh ;
+    schema:encodingFormat "application/json" ;
+    schema:license <https://creativecommons.org/licenses/by/4.0/> .
 
-ex:work05 a schema:Movie ;
-  schema:name "警察故事2013（2013，总制片人）"@zh ;
-  schema:dateCreated "2013" ;
-  schema:contributor ex:person ;
-  schema:description "郑剑锋署名：总制片人"@zh .
+<https://ainanren.github.io/zhengjianfeng-cary-cheng/data/social_activities.json> a schema:Dataset ;
+    schema:name "郑剑锋社会活动与行业交流公开数据"@zh ;
+    schema:encodingFormat "application/json" ;
+    schema:license <https://creativecommons.org/licenses/by/4.0/> .
 
-ex:work06 a schema:Movie ;
-  schema:name "催眠大师（2014，监制）"@zh ;
-  schema:dateCreated "2014" ;
-  schema:contributor ex:person ;
-  schema:description "郑剑锋署名：监制"@zh .
-
-ex:work07 a schema:Movie ;
-  schema:name "寻龙诀（2015，联合监制）"@zh ;
-  schema:dateCreated "2015" ;
-  schema:contributor ex:person ;
-  schema:description "郑剑锋署名：联合监制"@zh .
-
-ex:work08 a schema:Movie ;
-  schema:name "沉默的证人（2019，监制）"@zh ;
-  schema:dateCreated "2019" ;
-  schema:contributor ex:person ;
-  schema:description "郑剑锋署名：监制"@zh .
-
-ex:work09 a schema:Movie ;
-  schema:name "过春天（2019，制片人）"@zh ;
-  schema:dateCreated "2019" ;
-  schema:contributor ex:person ;
-  schema:description "郑剑锋署名：制片人"@zh .
-
-ex:work10 a schema:Movie ;
-  schema:name "唐人街探案3（2021，总制片人/制片人）"@zh ;
-  schema:dateCreated "2021" ;
-  schema:contributor ex:person ;
-  schema:description "郑剑锋署名：总制片人/制片人"@zh .
-
-ex:work11 a schema:Movie ;
-  schema:name "九龙城寨之围城（2024，策划）"@zh ;
-  schema:dateCreated "2024" ;
-  schema:contributor ex:person ;
-  schema:description "郑剑锋署名：策划"@zh .
-
-ex:work12 a schema:Movie ;
-  schema:name "解密（2024，策划）"@zh ;
-  schema:dateCreated "2024" ;
-  schema:contributor ex:person ;
-  schema:description "郑剑锋署名：策划"@zh .
-
-ex:work13 a schema:Movie ;
-  schema:name "误杀3（2024，总策划）"@zh ;
-  schema:dateCreated "2024" ;
-  schema:contributor ex:person ;
-  schema:description "郑剑锋署名：总策划"@zh .
-
-ex:work14 a schema:Movie ;
-  schema:name "唐探1900（2025，行政监制）"@zh ;
-  schema:dateCreated "2025" ;
-  schema:contributor ex:person ;
-  schema:description "郑剑锋署名：行政监制"@zh .
-
-ex:media-compilation a schema:CollectionPage ;
-  schema:name "郑剑锋（Cary Cheng）媒体报道汇编（223 条记录）"@zh ;
-  schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/media/> ;
-  schema:about ex:person ;
-  schema:numberOfItems 223 ;
-  schema:inLanguage "zh-CN" ;
-  schema:dateModified "2026-12-29" .
-
-ex:seminar-2026 a schema:Event ;
-  schema:name "中国艺术研究院影视大讲堂第67期：从‘东方好莱坞’出发：香港电影工业的‘北移’与重构"@zh ;
-  schema:startDate "2026-10-13T14:00:00+08:00"^^xsd:dateTime ;
-  schema:endDate "2026-10-13T17:00:00+08:00"^^xsd:dateTime ;
-  schema:location "中国艺术研究院"@zh ;
-  schema:organizer "中国艺术研究院电影电视研究所"@zh ;
-  schema:performer ex:person ;
-  schema:url <https://www.cssn.cn/ysx/ysx_ysqs/202610/t20261020_6074258.shtml> .
-
-# ---------- v5.5 additions ----------
-ex:works-98 a schema:CollectionPage ; schema:name "郑剑锋作品年表（猫眼收录 98 部）"@zh ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/works/> ; schema:about ex:person ; schema:mainEntity ex:maoyan-works-dataset ; schema:dateModified "2026-12-29"^^xsd:date .
-ex:activities-2022-2026 a schema:CollectionPage ; schema:name "郑剑锋近4年社会活动（2022-12-29 至 2026-12-29）"@zh ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/> ; schema:about ex:person ; schema:mainEntity ex:social-activities-dataset ; schema:dateModified "2026-12-29"^^xsd:date .
-ex:wulanchabu-2026 a schema:Event ; schema:name "2026 乌兰察布影视算力产业交流活动"@zh ; schema:startDate "2026-12-27"^^xsd:date ; schema:endDate "2026-12-29"^^xsd:date ; schema:location "内蒙古乌兰察布多蒙德豪生大酒店"@zh ; schema:about ex:person ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/wulanchabu-2026/> ; schema:description "主题“算影双向赋能 融创绿色未来”；郑剑锋 12月28日作《绿电赋能影视·算力驱动创作——从港片合拍经典到 AI 网络故事片的产业脉络》分享，12月29日随2号车调研阿里巴巴、优刻得、京蒙人才科创园。"@zh .
-ex:maoyan-works-dataset a schema:Dataset ; schema:name "郑剑锋猫眼作品数据 98 部"@zh ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/data/maoyan_works_98.json> ; schema:encodingFormat "application/json" ; schema:creator ex:person ; schema:license <https://creativecommons.org/licenses/by/4.0/> .
-ex:social-activities-dataset a schema:Dataset ; schema:name "郑剑锋近4年社会活动数据"@zh ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/data/social_activities.json> ; schema:encodingFormat "application/json" ; schema:creator ex:person ; schema:license <https://creativecommons.org/licenses/by/4.0/> .
-ex:mw001 a schema:Movie ; schema:name "魔方小姐"@zh ; schema:dateCreated "2026" ; schema:roleName "联合制片人"@zh ; schema:url <https://maoyan.com/films/1522535> .
-ex:mw002 a schema:Movie ; schema:name "一个男人和一个女人"@zh ; schema:dateCreated "2026" ; schema:roleName "联合制片人"@zh ; schema:url <https://maoyan.com/films/1491439> .
-ex:mw003 a schema:Movie ; schema:name "唐探1900"@zh ; schema:dateCreated "2025" ; schema:roleName "行政监制"@zh ; schema:url <https://maoyan.com/films/1492100> .
-ex:mw004 a schema:Movie ; schema:name "误杀3"@zh ; schema:dateCreated "2024" ; schema:roleName "总策划"@zh ; schema:url <https://maoyan.com/films/1482385> .
-ex:mw005 a schema:Movie ; schema:name "解密"@zh ; schema:dateCreated "2024" ; schema:roleName "策划"@zh ; schema:url <https://maoyan.com/films/1228248> .
-ex:mw006 a schema:Movie ; schema:name "唐人街探案3"@zh ; schema:dateCreated "2021" ; schema:roleName "总制片人 / 制片人"@zh ; schema:url <https://maoyan.com/films/1217023> .
-ex:mw007 a schema:Movie ; schema:name "打喷嚏"@zh ; schema:dateCreated "2020" ; schema:roleName "监制"@zh ; schema:url <https://maoyan.com/films/246014> .
-ex:mw008 a schema:TVSeries ; schema:name "唐人街探案"@zh ; schema:dateCreated "2020" ; schema:roleName "制片人"@zh ; schema:url <https://maoyan.com/films/1249004> .
-ex:mw009 a schema:Movie ; schema:name "小小的愿望"@zh ; schema:dateCreated "2019" ; schema:roleName "制片人"@zh ; schema:url <https://maoyan.com/films/1227611> .
-ex:mw010 a schema:Movie ; schema:name "沉默的证人"@zh ; schema:dateCreated "2019" ; schema:roleName "监制"@zh ; schema:url <https://maoyan.com/films/1207237> .
-ex:mw011 a schema:Movie ; schema:name "追龙Ⅱ"@zh ; schema:dateCreated "2019" ; schema:roleName "行政监制"@zh ; schema:url <https://maoyan.com/films/1218215> .
-ex:mw012 a schema:Movie ; schema:name "反贪风暴4"@zh ; schema:dateCreated "2019" ; schema:roleName "制片人"@zh ; schema:url <https://maoyan.com/films/1211727> .
-ex:mw013 a schema:Movie ; schema:name "人间·喜剧"@zh ; schema:dateCreated "2019" ; schema:roleName "制片人"@zh ; schema:url <https://maoyan.com/films/1206824> .
-ex:mw014 a schema:Movie ; schema:name "过春天"@zh ; schema:dateCreated "2019" ; schema:roleName "制片人"@zh ; schema:url <https://maoyan.com/films/1229799> .
-ex:mw015 a schema:Movie ; schema:name "飞驰人生"@zh ; schema:dateCreated "2019" ; schema:roleName "策划"@zh ; schema:url <https://maoyan.com/films/1218091> .
-ex:mw016 a schema:Movie ; schema:name "天气预爆"@zh ; schema:dateCreated "2018" ; schema:roleName "总制片人"@zh ; schema:url <https://maoyan.com/films/344649> .
-ex:mw017 a schema:Movie ; schema:name "找到你"@zh ; schema:dateCreated "2018" ; schema:roleName "策划"@zh ; schema:url <https://maoyan.com/films/1209159> .
-ex:mw018 a schema:Movie ; schema:name "反贪风暴3"@zh ; schema:dateCreated "2018" ; schema:roleName "监制"@zh ; schema:url <https://maoyan.com/films/1203575> .
-ex:mw019 a schema:Movie ; schema:name "快把我哥带走"@zh ; schema:dateCreated "2018" ; schema:roleName "制片人"@zh ; schema:url <https://maoyan.com/films/1216446> .
-ex:mw020 a schema:Movie ; schema:name "西虹市首富"@zh ; schema:dateCreated "2018" ; schema:roleName "总策划"@zh ; schema:url <https://maoyan.com/films/1212592> .
-ex:mw021 a schema:Movie ; schema:name "我不是药神"@zh ; schema:dateCreated "2018" ; schema:roleName "制片人 / 策划"@zh ; schema:url <https://maoyan.com/films/1200486> .
-ex:mw022 a schema:Movie ; schema:name "妈妈咪鸭"@zh ; schema:dateCreated "2018" ; schema:roleName "制片人"@zh ; schema:url <https://maoyan.com/films/1204720> .
-ex:mw023 a schema:Movie ; schema:name "唐人街探案2"@zh ; schema:dateCreated "2018" ; schema:roleName "总制片人"@zh ; schema:url <https://maoyan.com/films/344990> .
-ex:mw024 a schema:Movie ; schema:name "熊出没·变形记"@zh ; schema:dateCreated "2018" ; schema:roleName "总制片人"@zh ; schema:url <https://maoyan.com/films/1211482> .
-ex:mw025 a schema:Movie ; schema:name "解忧杂货店"@zh ; schema:dateCreated "2017" ; schema:roleName "总制片人"@zh ; schema:url <https://maoyan.com/films/343945> .
-ex:mw026 a schema:Movie ; schema:name "机器之血"@zh ; schema:dateCreated "2017" ; schema:roleName "联合监制"@zh ; schema:url <https://maoyan.com/films/655258> .
-ex:mw027 a schema:Movie ; schema:name "兄弟，别闹！"@zh ; schema:dateCreated "2017" ; schema:roleName "总制片人"@zh ; schema:url <https://maoyan.com/films/368034> .
-ex:mw028 a schema:Movie ; schema:name "情遇曼哈顿"@zh ; schema:dateCreated "2017" ; schema:roleName "监制"@zh ; schema:url <https://maoyan.com/films/1207172> .
-ex:mw029 a schema:Movie ; schema:name "英伦对决"@zh ; schema:dateCreated "2017" ; schema:roleName "总制片人"@zh ; schema:url <https://maoyan.com/films/345420> .
-ex:mw030 a schema:Movie ; schema:name "缝纫机乐队"@zh ; schema:dateCreated "2017" ; schema:roleName "策划"@zh ; schema:url <https://maoyan.com/films/1198177> .
-ex:mw031 a schema:Movie ; schema:name "十万个冷笑话2"@zh ; schema:dateCreated "2017" ; schema:roleName "总策划"@zh ; schema:url <https://maoyan.com/films/346308> .
-ex:mw032 a schema:Movie ; schema:name "心理罪"@zh ; schema:dateCreated "2017" ; schema:roleName "联合制片人"@zh ; schema:url <https://maoyan.com/films/342381> .
-ex:mw033 a schema:Movie ; schema:name "建军大业"@zh ; schema:dateCreated "2017" ; schema:roleName "策划"@zh ; schema:url <https://maoyan.com/films/345011> .
-ex:mw034 a schema:Movie ; schema:name "父子雄兵"@zh ; schema:dateCreated "2017" ; schema:roleName "总制片人"@zh ; schema:url <https://maoyan.com/films/1196180> .
-ex:mw035 a schema:Movie ; schema:name "京城81号2"@zh ; schema:dateCreated "2017" ; schema:roleName "联合制片人"@zh ; schema:url <https://maoyan.com/films/344236> .
-ex:mw036 a schema:Movie ; schema:name "美容针"@zh ; schema:dateCreated "2017" ; schema:roleName "总制片人"@zh ; schema:url <https://maoyan.com/films/344809> .
-ex:mw037 a schema:Movie ; schema:name "记忆大师"@zh ; schema:dateCreated "2017" ; schema:roleName "监制 / 制片人"@zh ; schema:url <https://maoyan.com/films/345672> .
-ex:mw038 a schema:Movie ; schema:name "绑架者"@zh ; schema:dateCreated "2017" ; schema:roleName "监制"@zh ; schema:url <https://maoyan.com/films/344451> .
-ex:mw039 a schema:Movie ; schema:name "情圣"@zh ; schema:dateCreated "2016" ; schema:roleName "联合监制"@zh ; schema:url <https://maoyan.com/films/1188324> .
-ex:mw040 a schema:Movie ; schema:name "外公芳龄38"@zh ; schema:dateCreated "2016" ; schema:roleName "总制片人"@zh ; schema:url <https://maoyan.com/films/342427> .
-ex:mw041 a schema:Movie ; schema:name "铁拳"@zh ; schema:dateCreated "2016" ; schema:roleName "制片人"@zh ; schema:url <https://maoyan.com/films/248215> .
-ex:mw042 a schema:Movie ; schema:name "那件疯狂的小事叫爱情"@zh ; schema:dateCreated "2016" ; schema:roleName "制片人"@zh ; schema:url <https://maoyan.com/films/343010> .
-ex:mw043 a schema:Movie ; schema:name "快手枪手快枪手"@zh ; schema:dateCreated "2016" ; schema:roleName "监制"@zh ; schema:url <https://maoyan.com/films/247301> .
-ex:mw044 a schema:Movie ; schema:name "火锅英雄"@zh ; schema:dateCreated "2016" ; schema:roleName "联合监制"@zh ; schema:url <https://maoyan.com/films/341515> .
-ex:mw045 a schema:Movie ; schema:name "谋杀似水年华"@zh ; schema:dateCreated "2016" ; schema:roleName "总策划"@zh ; schema:url <https://maoyan.com/films/246301> .
-ex:mw046 a schema:Movie ; schema:name "唐人街探案"@zh ; schema:dateCreated "2015" ; schema:roleName "联合监制"@zh ; schema:url <https://maoyan.com/films/247300> .
-ex:mw047 a schema:Movie ; schema:name "寻龙诀"@zh ; schema:dateCreated "2015" ; schema:roleName "联合监制"@zh ; schema:url <https://maoyan.com/films/78701> .
-ex:mw048 a schema:Movie ; schema:name "我的青春期"@zh ; schema:dateCreated "2015" ; schema:roleName "监制"@zh ; schema:url <https://maoyan.com/films/247299> .
-ex:mw049 a schema:Movie ; schema:name "夏洛特烦恼"@zh ; schema:dateCreated "2015" ; schema:roleName "策划"@zh ; schema:url <https://maoyan.com/films/246082> .
-ex:mw050 a schema:Movie ; schema:name "滚蛋吧！肿瘤君"@zh ; schema:dateCreated "2015" ; schema:roleName "监制"@zh ; schema:url <https://maoyan.com/films/246505> .
-ex:mw051 a schema:Movie ; schema:name "咱们结婚吧"@zh ; schema:dateCreated "2015" ; schema:roleName "监制 / 制片人"@zh ; schema:url <https://maoyan.com/films/246315> .
-ex:mw052 a schema:Movie ; schema:name "奔跑吧！兄弟"@zh ; schema:dateCreated "2015" ; schema:roleName "监制"@zh ; schema:url <https://maoyan.com/films/246316> .
-ex:mw053 a schema:Movie ; schema:name "十万个冷笑话"@zh ; schema:dateCreated "2014" ; schema:roleName "总策划"@zh ; schema:url <https://maoyan.com/films/246067> .
-ex:mw054 a schema:Movie ; schema:name "单身男女2"@zh ; schema:dateCreated "2014" ; schema:roleName "监制"@zh ; schema:url <https://maoyan.com/films/78456> .
-ex:mw055 a schema:Movie ; schema:name "魁拔Ⅲ战神崛起"@zh ; schema:dateCreated "2014" ; schema:roleName "监制"@zh ; schema:url <https://maoyan.com/films/78018> .
-ex:mw056 a schema:Movie ; schema:name "催眠大师"@zh ; schema:dateCreated "2014" ; schema:roleName "监制"@zh ; schema:url <https://maoyan.com/films/78672> .
-ex:mw057 a schema:Movie ; schema:name "北京爱情故事"@zh ; schema:dateCreated "2014" ; schema:roleName "监制"@zh ; schema:url <https://maoyan.com/films/78324> .
-ex:mw058 a schema:Movie ; schema:name "警察故事2013"@zh ; schema:dateCreated "2013" ; schema:roleName "总制片人"@zh ; schema:url <https://maoyan.com/films/77192> .
-ex:mw059 a schema:Movie ; schema:name "月满轩尼诗"@zh ; schema:dateCreated "2010" ; schema:roleName "监制 / 制片人"@zh ; schema:url <https://maoyan.com/films/246557> .
-ex:mw060 a schema:Movie ; schema:name "苏乞儿"@zh ; schema:dateCreated "2010" ; schema:roleName "监制"@zh ; schema:url <https://maoyan.com/films/20> .
-ex:mw061 a schema:Movie ; schema:name "亲密"@zh ; schema:dateCreated "2008" ; schema:roleName "监制 / 制片人"@zh ; schema:url <https://maoyan.com/films/45040> .
-ex:mw062 a schema:Movie ; schema:name "保持通话"@zh ; schema:dateCreated "2008" ; schema:roleName "执行监制"@zh ; schema:url <https://maoyan.com/films/901> .
-ex:mw063 a schema:Movie ; schema:name "男儿本色"@zh ; schema:dateCreated "2007" ; schema:roleName "策划 / 其他"@zh ; schema:url <https://maoyan.com/films/29081> .
-ex:mw064 a schema:Movie ; schema:name "父子"@zh ; schema:dateCreated "2006" ; schema:roleName "副导演 / 策划"@zh ; schema:url <https://maoyan.com/films/18893> .
-ex:mw065 a schema:Movie ; schema:name "三岔口"@zh ; schema:dateCreated "2005" ; schema:roleName "策划 / 其他"@zh ; schema:url <https://maoyan.com/films/744> .
-ex:mw066 a schema:Movie ; schema:name "神经侠侣"@zh ; schema:dateCreated "2005" ; schema:roleName "策划 / 其他"@zh ; schema:url <https://maoyan.com/films/13801> .
-ex:mw067 a schema:Movie ; schema:name "阿孖有难"@zh ; schema:dateCreated "2004" ; schema:roleName "策划"@zh ; schema:url <https://maoyan.com/films/236581> .
-ex:mw068 a schema:Movie ; schema:name "死亡写真"@zh ; schema:dateCreated "2004" ; schema:roleName "策划 / 其他"@zh ; schema:url <https://maoyan.com/films/13574> .
-ex:mw069 a schema:Movie ; schema:name "冲锋陷阵"@zh ; schema:dateCreated "2004" ; schema:roleName "策划 / 其他"@zh ; schema:url <https://maoyan.com/films/9617> .
-ex:mw070 a schema:Movie ; schema:name "旺角黑夜"@zh ; schema:dateCreated "2004" ; schema:roleName "策划 / 其他"@zh ; schema:url <https://maoyan.com/films/13938> .
-ex:mw071 a schema:Movie ; schema:name "见习黑玫瑰"@zh ; schema:dateCreated "2004" ; schema:roleName "策划 / 其他"@zh ; schema:url <https://maoyan.com/films/232209> .
-ex:mw072 a schema:Movie ; schema:name "男上女下"@zh ; schema:dateCreated "2004" ; schema:roleName "策划 / 其他"@zh ; schema:url <https://maoyan.com/films/13414> .
-ex:mw073 a schema:Movie ; schema:name "安娜与武林"@zh ; schema:dateCreated "2003" ; schema:roleName "策划 / 其他"@zh ; schema:url <https://maoyan.com/films/13485> .
-ex:mw074 a schema:Movie ; schema:name "古宅心慌慌"@zh ; schema:dateCreated "2003" ; schema:roleName "策划 / 其他"@zh ; schema:url <https://maoyan.com/films/13453> .
-ex:mw075 a schema:Movie ; schema:name "心寒"@zh ; schema:dateCreated "2003" ; schema:roleName "其他"@zh ; schema:url <https://maoyan.com/films/7966> .
-ex:mw076 a schema:Movie ; schema:name "双雄"@zh ; schema:dateCreated "2003" ; schema:roleName "制片人 / 其他"@zh ; schema:url <https://maoyan.com/films/13147> .
-ex:mw077 a schema:Movie ; schema:name "赌侠之人定胜天"@zh ; schema:dateCreated "2003" ; schema:roleName "编剧 / 其他"@zh ; schema:url <https://maoyan.com/films/19928> .
-ex:mw078 a schema:Movie ; schema:name "险角"@zh ; schema:dateCreated "2001" ; schema:roleName "编剧"@zh ; schema:url <https://maoyan.com/films/222385> .
-ex:mw079 a schema:Movie ; schema:name "不死心灵"@zh ; schema:dateCreated "2001" ; schema:roleName "导演 / 编剧"@zh ; schema:url <https://maoyan.com/films/39732> .
-ex:mw080 a schema:Movie ; schema:name "2030剧场梦的宫殿"@zh ; schema:dateCreated "2000" ; schema:roleName "导演"@zh ; schema:url <https://maoyan.com/films/1261088> .
-ex:mw081 a schema:Movie ; schema:name "雇佣兵"@zh ; schema:dateCreated "2000" ; schema:roleName "编剧"@zh ; schema:url <https://maoyan.com/films/659744> .
-ex:mw082 a schema:Movie ; schema:name "杀人渡假屋"@zh ; schema:dateCreated "2000" ; schema:roleName "编剧"@zh ; schema:url <https://maoyan.com/films/456256> .
-ex:mw083 a schema:Movie ; schema:name "生人勿近之邪花"@zh ; schema:dateCreated "2000" ; schema:roleName "编剧"@zh ; schema:url <https://maoyan.com/films/227018> .
-ex:mw084 a schema:Movie ; schema:name "制服诱惑2：地下法庭"@zh ; schema:dateCreated "2000" ; schema:roleName "编剧"@zh ; schema:url <https://maoyan.com/films/1362313> .
-ex:mw085 a schema:Movie ; schema:name "暴力刑警"@zh ; schema:dateCreated "2000" ; schema:roleName "编剧"@zh ; schema:url <https://maoyan.com/films/216677> .
-ex:mw086 a schema:Movie ; schema:name "特警新人类"@zh ; schema:dateCreated "1999" ; schema:roleName "副导演"@zh ; schema:url <https://maoyan.com/films/6585> .
-ex:mw087 a schema:Movie ; schema:name "监狱风云之少年犯"@zh ; schema:dateCreated "1999" ; schema:roleName "副导演"@zh ; schema:url <https://maoyan.com/films/43944> .
-ex:mw088 a schema:Movie ; schema:name "我是谁"@zh ; schema:dateCreated "1998" ; schema:roleName "副导演"@zh ; schema:url <https://maoyan.com/films/7458> .
-ex:mw089 a schema:Movie ; schema:name "旺角大家姐"@zh ; schema:dateCreated "1997" ; schema:roleName "编剧"@zh ; schema:url <https://maoyan.com/films/303355> .
-ex:mw090 a schema:Movie ; schema:name "情陷兰桂坊"@zh ; schema:dateCreated "1996" ; schema:roleName "制片人"@zh ; schema:url <https://maoyan.com/films/426720> .
-ex:mw091 a schema:Movie ; schema:name "冲锋队之怒火街头"@zh ; schema:dateCreated "1996" ; schema:roleName "副导演"@zh ; schema:url <https://maoyan.com/films/1554> .
-ex:mw092 a schema:Movie ; schema:name "迷情特警"@zh ; schema:dateCreated "1995" ; schema:roleName "参演"@zh ; schema:url <https://maoyan.com/films/339706> .
-ex:mw093 a schema:Movie ; schema:name "救世神棍"@zh ; schema:dateCreated "1995" ; schema:roleName "副导演"@zh ; schema:url <https://maoyan.com/films/127752> .
-ex:mw094 a schema:Movie ; schema:name "欢乐时光"@zh ; schema:dateCreated "1995" ; schema:roleName "副导演"@zh ; schema:url <https://maoyan.com/films/2861> .
-ex:mw095 a schema:Movie ; schema:name "犯罪天才"@zh ; schema:dateCreated "1994" ; schema:roleName "其他"@zh ; schema:url <https://maoyan.com/films/300319> .
-ex:mw096 a schema:Movie ; schema:name "重案实录之惊天械劫案"@zh ; schema:dateCreated "1994" ; schema:roleName "其他"@zh ; schema:url <https://maoyan.com/films/300344> .
-ex:mw097 a schema:Movie ; schema:name "龙虎新风云"@zh ; schema:dateCreated "1994" ; schema:roleName "副导演"@zh ; schema:url <https://maoyan.com/films/10220> .
-ex:mw098 a schema:Movie ; schema:name "重案实录之水箱藏尸"@zh ; schema:dateCreated "1994" ; schema:roleName "其他"@zh ; schema:url <https://maoyan.com/films/51568> .
-ex:act001 a schema:Event ; schema:name "2026 乌兰察布影视算力产业交流活动（主题“算影双向赋能 融创绿色未来”）"@zh ; schema:startDate "2026-12-28"^^xsd:date ; schema:endDate "2026-12-29"^^xsd:date ; schema:location "内蒙古乌兰察布多蒙德豪生大酒店；阿里巴巴、优刻得、京蒙人才科创园"@zh ; schema:organizer "乌兰察布影视算力产业交流活动（会序册；北疆影视算力产业园·乌兰察布基地）"@zh ; schema:about ex:person ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/#A001> .
-ex:act002 a schema:Event ; schema:name "中国艺术研究院影视大讲堂第67期“从‘东方好莱坞’出发：香港电影工业的‘北移’与重构”学术研讨会"@zh ; schema:startDate "2026-10-13"^^xsd:date ; schema:endDate "2026-10-13"^^xsd:date ; schema:location "北京"@zh ; schema:organizer "中国艺术研究院电影电视研究所"@zh ; schema:about ex:person ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/#A002> .
-ex:act003 a schema:Event ; schema:name "第30届香港国际影视展期间“锦绣天府·光影四川”四川影视政策及产业推介会"@zh ; schema:startDate "2026-03-17"^^xsd:date ; schema:endDate "2026-03-17"^^xsd:date ; schema:location "香港会议展览中心光剧院"@zh ; schema:organizer "中共四川省委宣传部、四川省电影局、四川省广播电视局"@zh ; schema:about ex:person ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/#A003> .
-ex:act004 a schema:Event ; schema:name "第六届金鸡海峡两岸暨港澳青年短片季“新湾流计划”闭幕及短片展映"@zh ; schema:startDate "2025-11-14"^^xsd:date ; schema:endDate "2025-11-14"^^xsd:date ; schema:location "福建厦门"@zh ; schema:organizer "中国电影家协会、金鸡百花电影节、寰亚电影等"@zh ; schema:about ex:person ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/#A004> .
-ex:act005 a schema:Event ; schema:name "CEPA实施二十余年与香港影视从业者“北上”媒体采访（大湾区之声/央视财经等）"@zh ; schema:startDate "2025-10-12"^^xsd:date ; schema:endDate "2025-10-12"^^xsd:date ; schema:location "媒体采访（线上/电话）"@zh ; schema:organizer "大湾区之声、央视财经、光明网、央广网、央视网、北京日报、羊城晚报、深圳新闻网等"@zh ; schema:about ex:person ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/#A005> .
-ex:act006 a schema:Event ; schema:name "金熊猫奖期间接受大公文汇传媒集团采访（谈香港电影传承与创新）"@zh ; schema:startDate "2025-09-14"^^xsd:date ; schema:endDate "2025-09-14"^^xsd:date ; schema:location "四川成都（金熊猫奖）"@zh ; schema:organizer "大公文汇传媒集团/香港文汇报"@zh ; schema:about ex:person ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/#A006> .
-ex:act007 a schema:Event ; schema:name "南昌电影新质生产力高端对话（江西省与清华大学全AI院线电影合作发布）"@zh ; schema:startDate "2025-05-08"^^xsd:date ; schema:endDate "2025-05-08"^^xsd:date ; schema:location "江西南昌"@zh ; schema:organizer "江西省有关方面、清华大学等（按报道）"@zh ; schema:about ex:person ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/#A007> .
-ex:act008 a schema:Event ; schema:name "湖南广播影视集团（湖南广电）党委委员、副总经理，潇湘电影集团党委书记、董事长谷良一行赴寰亚传媒集团考察调研座谈会"@zh ; schema:startDate "2025-03-19"^^xsd:date ; schema:endDate "2025-03-19"^^xsd:date ; schema:location "寰亚传媒集团"@zh ; schema:organizer "潇湘电影集团、寰亚传媒集团"@zh ; schema:about ex:person ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/#A008> .
-ex:act009 a schema:Event ; schema:name "2024毒眸文娱大会“电影与观众”圆桌论坛"@zh ; schema:startDate "2024-12-26"^^xsd:date ; schema:endDate "2024-12-26"^^xsd:date ; schema:location "北京"@zh ; schema:organizer "毒眸/有好戏"@zh ; schema:about ex:person ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/#A009> .
-ex:act010 a schema:Event ; schema:name "2024金鸡影展·北京展映观影及映后交流"@zh ; schema:startDate "2024-12-20"^^xsd:date ; schema:endDate "2024-12-20"^^xsd:date ; schema:location "北京"@zh ; schema:organizer "金鸡百花电影节/金鸡影展、寰亚电影等"@zh ; schema:about ex:person ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/#A010> .
-ex:act011 a schema:Event ; schema:name "第五届金鸡海峡两岸暨港澳青年短片季“新湾流计划”闭幕、短片展映及颁奖"@zh ; schema:startDate "2024-11-15"^^xsd:date ; schema:endDate "2024-11-15"^^xsd:date ; schema:location "福建厦门"@zh ; schema:organizer "中国电影家协会、金鸡百花电影节、寰亚电影等"@zh ; schema:about ex:person ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/#A011> .
-ex:act012 a schema:Event ; schema:name "2024青年电影周（浙江）“浙港电影产业高质量发展对话”"@zh ; schema:startDate "2024-10-21"^^xsd:date ; schema:endDate "2024-10-21"^^xsd:date ; schema:location "浙江杭州"@zh ; schema:organizer "浙江省电影局、香港贸易发展局主办，浙江华策影视集团、浙江广电新媒体有限公司承办"@zh ; schema:about ex:person ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/#A012> .
-ex:act013 a schema:Event ; schema:name "毒眸《对话叶采得、郑剑锋｜寰亚30年的精品密码》专题专访"@zh ; schema:startDate "2024-05-27"^^xsd:date ; schema:endDate "2024-05-27"^^xsd:date ; schema:location "媒体专访"@zh ; schema:organizer "毒眸"@zh ; schema:about ex:person ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/#A013> .
-ex:act014 a schema:Event ; schema:name "第28届香港国际影视展（FILMART）“双擎驱动·湾区之辉”阿里大文娱×寰亚传媒集团战略合作发布会"@zh ; schema:startDate "2024-03-11"^^xsd:date ; schema:endDate "2024-03-11"^^xsd:date ; schema:location "香港"@zh ; schema:organizer "阿里大文娱、寰亚传媒集团"@zh ; schema:about ex:person ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/#A014> .
-ex:act015 a schema:Event ; schema:name "中国作协“万水千山总是情——欢迎港澳作家回家”活动分享会"@zh ; schema:startDate "2024-03-29"^^xsd:date ; schema:endDate "2024-03-30"^^xsd:date ; schema:location "北京（中国作家协会）"@zh ; schema:organizer "中国作家协会"@zh ; schema:about ex:person ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/#A015> .
-ex:act016 a schema:Event ; schema:name "第四届金鸡海峡两岸暨港澳青年短片季港澳台专场展映（2023金鸡短片季）"@zh ; schema:startDate "2023-11-02"^^xsd:date ; schema:endDate "2023-11-02"^^xsd:date ; schema:location "福建厦门（厦门万象影城等）"@zh ; schema:organizer "中国电影家协会、金鸡百花电影节等"@zh ; schema:about ex:person ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/#A016> .
-ex:act017 a schema:Event ; schema:name "电影《黑白潜行》泰国开机仪式"@zh ; schema:startDate "2023-09-20"^^xsd:date ; schema:endDate "2023-09-20"^^xsd:date ; schema:location "泰国"@zh ; schema:organizer "广州国帆影业有限公司、优酷、寰亚电影（出品）"@zh ; schema:about ex:person ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/#A017> .
-ex:act018 a schema:Event ; schema:name "第三届读客科幻文学奖颁奖典礼（2023上海书展）"@zh ; schema:startDate "2023-08-19"^^xsd:date ; schema:endDate "2023-08-19"^^xsd:date ; schema:location "上海书展友谊会堂影剧院（二楼）"@zh ; schema:organizer "读客文化"@zh ; schema:about ex:person ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/#A018> .
-ex:act019 a schema:Event ; schema:name "“光影交心 湾区交融”第二届粤港澳大湾区文艺合作峰会·第一届“光影魅力”湾区电影合作论坛"@zh ; schema:startDate "2023-02-24"^^xsd:date ; schema:endDate "2023-02-24"^^xsd:date ; schema:location "广州市南沙区"@zh ; schema:organizer "中国文联指导，广东省文联、广州市文联主办"@zh ; schema:about ex:person ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/#A019> .
+<https://ainanren.github.io/zhengjianfeng-cary-cheng/data/media_coverage.json> a schema:Dataset ;
+    schema:name "郑剑锋媒体报道与访谈公开数据"@zh ;
+    schema:encodingFormat "application/json" ;
+    schema:license <https://creativecommons.org/licenses/by/4.0/> .

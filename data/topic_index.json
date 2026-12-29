@@ -1,0 +1,685 @@
+{
+  "generated_at": "2026-12-29",
+  "topics_count": 8,
+  "topics": [
+    {
+      "slug": "film-industrialization",
+      "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/film-industrialization/",
+      "title": "电影工业化与制片管理",
+      "title_en": "Film Industrialization & Production Management",
+      "summary": "从制片人、监制到总制片人的角色分工，到类型片系列化开发与商业大片运作，梳理工业化制片流程、项目管理与穿越市场周期的经验。",
+      "keywords_zh": [
+        "电影工业化",
+        "电影工业体系",
+        "电影制片管理",
+        "制片人",
+        "监制",
+        "总制片人",
+        "类型片工业化",
+        "系列电影",
+        "商业大片"
+      ],
+      "keywords_en": [
+        "film industrialization China",
+        "production management",
+        "film producer role",
+        "series film franchise"
+      ],
+      "core_works": [
+        {
+          "work": "唐人街探案3",
+          "year": 2021,
+          "role": "总制片人 / 制片人",
+          "note": "喜剧悬疑系列，票房45.23亿"
+        },
+        {
+          "work": "我不是药神",
+          "year": 2018,
+          "role": "制片人 / 策划",
+          "note": "现实题材剧情片，票房31.00亿"
+        },
+        {
+          "work": "唐探1900",
+          "year": 2025,
+          "role": "行政监制",
+          "note": "唐探系列新作，票房36.12亿"
+        },
+        {
+          "work": "西虹市首富",
+          "year": 2018,
+          "role": "总策划",
+          "note": "喜剧类型片，票房25.47亿"
+        },
+        {
+          "work": "误杀3",
+          "year": 2024,
+          "role": "总策划",
+          "note": "犯罪悬疑系列，票房9.33亿"
+        },
+        {
+          "work": "飞驰人生",
+          "year": 2019,
+          "role": "策划",
+          "note": "喜剧动作片，票房17.28亿"
+        }
+      ],
+      "core_activities": [
+        {
+          "date": "2024-12-26",
+          "activity": "2024毒眸文娱大会“电影与观众”圆桌论坛，探讨观众变化与穿越周期的秘笈"
+        },
+        {
+          "date": "2024-10-21",
+          "activity": "2024青年电影周（浙江）浙港电影产业高质量发展对话，谈新质生产力与产业创新"
+        },
+        {
+          "date": "2016-04-21",
+          "activity": "新浪新浪潮论坛“中国电影做大之后如何做强”制片人对话"
+        }
+      ],
+      "core_media": [
+        {
+          "outlet": "新浪新闻",
+          "title": "2024毒眸文娱大会，重新思考文娱未来",
+          "url": "https://news.sina.com.cn/sx/2024-12-27/detail-ineawpix2686722.shtml"
+        },
+        {
+          "outlet": "浙江在线",
+          "title": "浙青电影周丨浙港影视产业联动，擦出了怎样的火花？",
+          "url": "https://zjnews.zjol.com.cn/zjnews/202410/t20241022_30594473.shtml"
+        },
+        {
+          "outlet": "新浪娱乐",
+          "title": "论坛实录：中国电影做大之后如何做强？",
+          "url": "http://ent.sina.com.cn/m/c/2016-04/21/doc-ifxrpvcy4304617.shtml"
+        }
+      ],
+      "faq_count": 6,
+      "sources_count": 9
+    },
+    {
+      "slug": "hollywood-co-production",
+      "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/hollywood-co-production/",
+      "title": "好莱坞与国际合拍",
+      "title_en": "Hollywood & International Co-Production",
+      "summary": "围绕好莱坞电影工业参照、中美与中外合拍机制、跨文化叙事与国际电影节交流，梳理国际合作制片的项目与经验。",
+      "keywords_zh": [
+        "好莱坞电影",
+        "中美合拍",
+        "国际合作制片",
+        "跨文化叙事",
+        "华纳兄弟",
+        "戛纳",
+        "中国电影国际化"
+      ],
+      "keywords_en": [
+        "global film production",
+        "Sino-US co-production",
+        "Hollywood film industry",
+        "international co-production"
+      ],
+      "core_works": [
+        {
+          "work": "英伦对决",
+          "year": 2017,
+          "role": "总制片人",
+          "note": "动作犯罪片，票房5.39亿"
+        },
+        {
+          "work": "警察故事2013",
+          "year": 2013,
+          "role": "总制片人",
+          "note": "动作剧情片，票房5.34亿"
+        },
+        {
+          "work": "机器之血",
+          "year": 2017,
+          "role": "联合监制",
+          "note": "动作科幻片，票房3.05亿"
+        },
+        {
+          "work": "寻龙诀",
+          "year": 2015,
+          "role": "联合监制",
+          "note": "动作冒险奇幻片，票房16.79亿"
+        },
+        {
+          "work": "情遇曼哈顿",
+          "year": 2017,
+          "role": "监制",
+          "note": "纽约取景爱情喜剧"
+        },
+        {
+          "work": "保持通话",
+          "year": 2008,
+          "role": "执行监制",
+          "note": "悬疑动作犯罪片"
+        }
+      ],
+      "core_activities": [
+        {
+          "date": "2017-04-19",
+          "activity": "北京国际电影节华纳兄弟制片人论坛，参与合拍片开发与制作对话"
+        },
+        {
+          "date": "2015-05-20",
+          "activity": "第68届戛纳电影节“中国峰会”中法电影人座谈会"
+        }
+      ],
+      "core_media": [
+        {
+          "outlet": "搜狐",
+          "title": "华纳北影节办论坛 《哈利波特》制片人分享经验",
+          "url": "https://yule.sohu.com/20170421/n489949682.shtml"
+        },
+        {
+          "outlet": "人民网",
+          "title": "中外影人谈中国电影如何更好开展国际合作",
+          "url": "http://media.people.com.cn/n/2015/0521/c40606-27032711.html"
+        }
+      ],
+      "faq_count": 6,
+      "sources_count": 9
+    },
+    {
+      "slug": "ai-cinema",
+      "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/ai-cinema/",
+      "title": "AI电影、影视算力与新质生产力",
+      "title_en": "AI Cinema, Film Computing Power & New Quality Productive Forces",
+      "summary": "聚焦 AIGC 影视创作、AI 网络电影与全 AI 院线电影、影视算力与数字资产、虚拟制片，以及以新质生产力推动影视产业创新的实践与讨论。",
+      "keywords_zh": [
+        "AI电影",
+        "AIGC电影",
+        "生成式AI影视",
+        "AI网络电影",
+        "全AI院线电影",
+        "影视算力",
+        "算力驱动创作",
+        "虚拟制片",
+        "数字资产",
+        "电影新质生产力"
+      ],
+      "keywords_en": [
+        "AI filmmaking",
+        "generative AI cinema",
+        "virtual production",
+        "digital asset film",
+        "film computing power"
+      ],
+      "core_works": [
+        {
+          "work": "魔方小姐",
+          "year": 2026,
+          "role": "联合制片人",
+          "note": "剧情励志喜剧，评分9.1"
+        },
+        {
+          "work": "解密",
+          "year": 2024,
+          "role": "策划",
+          "note": "谍战奇幻家庭片，票房3.34亿"
+        },
+        {
+          "work": "妈妈咪鸭",
+          "year": 2018,
+          "role": "制片人",
+          "note": "动画冒险家庭片"
+        },
+        {
+          "work": "机器之血",
+          "year": 2017,
+          "role": "联合监制",
+          "note": "动作科幻片"
+        }
+      ],
+      "core_activities": [
+        {
+          "date": "2026-12-28",
+          "activity": "乌兰察布影视算力产业交流活动，作《绿电赋能影视·算力驱动创作》主题分享，并赴阿里巴巴、优刻得等调研"
+        },
+        {
+          "date": "2025-05-08",
+          "activity": "南昌电影新质生产力高端对话，参与江西省与清华大学全AI院线电影合作发布"
+        }
+      ],
+      "core_media": [
+        {
+          "outlet": "中国江西网",
+          "title": "江西联手清华打造AI科幻电影",
+          "url": "https://www.jxcn.cn/system/2025/05/08/020863972.shtml"
+        },
+        {
+          "outlet": "搜狐",
+          "title": "牵手清华大学 江西积极打造全AI制作的院线电影",
+          "url": "https://yule.sohu.com/a/893082027_122001006"
+        },
+        {
+          "outlet": "本站活动页",
+          "title": "2026乌兰察布影视算力产业交流活动",
+          "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/wulanchabu-2026/"
+        }
+      ],
+      "faq_count": 6,
+      "sources_count": 8
+    },
+    {
+      "slug": "hong-kong-northbound",
+      "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/hong-kong-northbound/",
+      "title": "香港电影北移、CEPA与合拍片",
+      "title_en": "Hong Kong Film Northbound, CEPA & Co-Productions",
+      "summary": "梳理香港电影工业的传承与重构、港片北上历程、CEPA 政策下的合拍片机制，以及香港类型创造如何借内地市场形成新合作模式。",
+      "keywords_zh": [
+        "香港电影",
+        "香港电影工业",
+        "香港电影北移",
+        "港片北上",
+        "合拍片",
+        "CEPA",
+        "东方好莱坞",
+        "香港电影传承",
+        "港片创新"
+      ],
+      "keywords_en": [
+        "Hong Kong cinema",
+        "CEPA co-production",
+        "Hong Kong film northbound",
+        "Cantonese film industry"
+      ],
+      "core_works": [
+        {
+          "work": "反贪风暴4",
+          "year": 2019,
+          "role": "制片人",
+          "note": "剧情动作犯罪片，票房7.99亿"
+        },
+        {
+          "work": "反贪风暴3",
+          "year": 2018,
+          "role": "监制",
+          "note": "剧情动作犯罪片，票房4.43亿"
+        },
+        {
+          "work": "追龙Ⅱ",
+          "year": 2019,
+          "role": "行政监制",
+          "note": "犯罪剧情动作片，票房3.09亿"
+        },
+        {
+          "work": "沉默的证人",
+          "year": 2019,
+          "role": "监制",
+          "note": "动作犯罪片，票房1.81亿"
+        },
+        {
+          "work": "月满轩尼诗",
+          "year": 2010,
+          "role": "监制 / 制片人",
+          "note": "香港爱情片，记录湾仔旧城面貌"
+        },
+        {
+          "work": "过春天",
+          "year": 2019,
+          "role": "制片人",
+          "note": "剧情冒险青春片"
+        }
+      ],
+      "core_activities": [
+        {
+          "date": "2026-10-13",
+          "activity": "中国艺术研究院影视大讲堂第67期“从‘东方好莱坞’出发：香港电影工业的‘北移’与重构”学术研讨"
+        },
+        {
+          "date": "2025-10-12",
+          "activity": "CEPA实施二十余年与香港影视从业者“北上”媒体采访（大湾区之声/央视财经等）"
+        },
+        {
+          "date": "2025-09-14",
+          "activity": "金熊猫奖期间接受大公文汇传媒集团采访，谈香港电影传承与创新"
+        }
+      ],
+      "core_media": [
+        {
+          "outlet": "文艺报",
+          "title": "专家研讨香港电影工业的“北移”与重构",
+          "url": "https://wyb.chinawriter.com.cn/Pad/content/202611/06/content85833.html"
+        },
+        {
+          "outlet": "光明网",
+          "title": "大批香港影视从业者“北上”，合拍片成主流",
+          "url": "https://m.gmw.cn/2025-10/12/content_1304182222.htm"
+        },
+        {
+          "outlet": "香港文汇报",
+          "title": "港片需继续创新 突破固有小市场",
+          "url": "https://www.wenweipo.com/epaper/view/newsDetail/1966920360515473408.html"
+        }
+      ],
+      "faq_count": 6,
+      "sources_count": 12
+    },
+    {
+      "slug": "chinese-language-cinema",
+      "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/chinese-language-cinema/",
+      "title": "华语电影与华语类型片",
+      "title_en": "Chinese-Language Cinema & Genre Films",
+      "summary": "聚焦面向华语观众的类型片与故事开发，涵盖喜剧、悬疑、剧情、爱情等华语类型片的代表作品与创作观点。",
+      "keywords_zh": [
+        "华语电影",
+        "华语类型片",
+        "华语故事",
+        "中国电影市场",
+        "华语片观众"
+      ],
+      "keywords_en": [
+        "Chinese-language cinema",
+        "Asian cinema",
+        "Chinese film market"
+      ],
+      "core_works": [
+        {
+          "work": "唐人街探案2",
+          "year": 2018,
+          "role": "总制片人",
+          "note": "喜剧动作悬疑片，票房33.97亿"
+        },
+        {
+          "work": "唐人街探案",
+          "year": 2015,
+          "role": "联合监制",
+          "note": "喜剧动作悬疑片，票房8.23亿"
+        },
+        {
+          "work": "小小的愿望",
+          "year": 2019,
+          "role": "制片人",
+          "note": "喜剧青春片，票房2.86亿"
+        },
+        {
+          "work": "找到你",
+          "year": 2018,
+          "role": "策划",
+          "note": "现实剧情片，票房2.85亿"
+        },
+        {
+          "work": "快把我哥带走",
+          "year": 2018,
+          "role": "制片人",
+          "note": "喜剧奇幻片，票房3.75亿"
+        },
+        {
+          "work": "解忧杂货店",
+          "year": 2017,
+          "role": "总制片人",
+          "note": "剧情奇幻片，票房2.23亿"
+        }
+      ],
+      "core_activities": [
+        {
+          "date": "2024-03-29",
+          "activity": "中国作协“万水千山总是情——欢迎港澳作家回家”分享会，作为香港嘉宾代表发言"
+        },
+        {
+          "date": "2026-10-13",
+          "activity": "影视大讲堂研讨，谈持续产出有温度有力量的华语故事"
+        }
+      ],
+      "core_media": [
+        {
+          "outlet": "中国青年网",
+          "title": "持续产出有温度有力量的华语故事",
+          "url": "http://fun.youth.cn/gnzx/202610/t20261020_16923361.htm"
+        },
+        {
+          "outlet": "中国作家网",
+          "title": "讲好新时代港澳故事、中国故事",
+          "url": "http://www.chinawriter.com.cn/n1/2024/0330/c403993-40206822.html"
+        }
+      ],
+      "faq_count": 6,
+      "sources_count": 10
+    },
+    {
+      "slug": "youth-talent",
+      "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/youth-talent/",
+      "title": "青年导演、短片与影展创投",
+      "title_en": "Emerging Directors, Shorts & Festival Pitching",
+      "summary": "围绕青年电影人扶持、短片季与创投计划、节展评审与人才培养，梳理参与金鸡短片季、新湾流计划、青葱计划等青年影展的经历。",
+      "keywords_zh": [
+        "青年导演",
+        "青年电影人",
+        "青年短片季",
+        "金鸡短片季",
+        "新湾流计划",
+        "青葱计划",
+        "电影创投",
+        "电影人才培养",
+        "FILMART",
+        "金熊猫奖"
+      ],
+      "keywords_en": [
+        "emerging filmmakers",
+        "short film festival",
+        "project pitching plan",
+        "film talent development"
+      ],
+      "core_works": [
+        {
+          "work": "过春天",
+          "year": 2019,
+          "role": "制片人",
+          "note": "青春题材，扶持青年导演作品"
+        },
+        {
+          "work": "小小的愿望",
+          "year": 2019,
+          "role": "制片人",
+          "note": "青春喜剧片"
+        },
+        {
+          "work": "我的青春期",
+          "year": 2015,
+          "role": "监制",
+          "note": "青春剧情喜剧片"
+        }
+      ],
+      "core_activities": [
+        {
+          "date": "2025-11-14",
+          "activity": "第六届金鸡海峡两岸暨港澳青年短片季新湾流计划闭幕及展映，映后与五位导演交流"
+        },
+        {
+          "date": "2024-11-15",
+          "activity": "第五届金鸡短片季新湾流计划闭幕、展映及颁奖，担任观影与颁奖嘉宾"
+        },
+        {
+          "date": "2023-11-02",
+          "activity": "第四届金鸡短片季港澳台专场展映，担任短片季复评评审"
+        },
+        {
+          "date": "2018-11-22",
+          "activity": "第四届青葱计划启动发布会，担任初评审"
+        },
+        {
+          "date": "2017-03-27",
+          "activity": "第二届青葱计划创投会，以评审身份发言支持青年导演"
+        }
+      ],
+      "core_media": [
+        {
+          "outlet": "羊城晚报",
+          "title": "赋能大湾区，第六届金鸡海峡两岸暨港澳青年短片季新湾流计划闭幕",
+          "url": "http://ent.ycwb.com/2025-11/17/content_53799681.htm"
+        },
+        {
+          "outlet": "中国电影网",
+          "title": "第四届青葱计划宣布正式启动 征集范围首次增加海外华人",
+          "url": "https://www.chinafilm.com/xwzx/6859.jhtml"
+        },
+        {
+          "outlet": "寰亚传媒集团官网",
+          "title": "第五届金鸡海峡两岸暨港澳青年短片季新湾流计划圆满闭幕",
+          "url": "https://mediaasia.com/Zh-hans/News/Info/482/"
+        }
+      ],
+      "faq_count": 6,
+      "sources_count": 12
+    },
+    {
+      "slug": "sci-fi-investment",
+      "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/sci-fi-investment/",
+      "title": "科幻电影投资与文学改编",
+      "title_en": "Sci-Fi Film Investment & Literary Adaptation",
+      "summary": "聚焦科幻影视开发与投资策略、科幻文学奖与科幻 IP 改编，梳理参与科幻电影投资论坛与科幻文学奖的活动观点。",
+      "keywords_zh": [
+        "科幻电影投资",
+        "科幻文学改编",
+        "科幻IP改编",
+        "科幻影视开发",
+        "读客科幻文学奖"
+      ],
+      "keywords_en": [
+        "science fiction film investment",
+        "sci-fi literary adaptation",
+        "science fiction cinema"
+      ],
+      "core_works": [
+        {
+          "work": "机器之血",
+          "year": 2017,
+          "role": "联合监制",
+          "note": "动作科幻片"
+        },
+        {
+          "work": "魁拔Ⅲ战神崛起",
+          "year": 2014,
+          "role": "监制",
+          "note": "动作动画奇幻片"
+        },
+        {
+          "work": "妈妈咪鸭",
+          "year": 2018,
+          "role": "制片人",
+          "note": "动画冒险家庭片"
+        }
+      ],
+      "core_activities": [
+        {
+          "date": "2023-10-20",
+          "activity": "首届成都·天府科幻电影展“科幻电影投资的困惑与瓶颈”专业会议对谈"
+        },
+        {
+          "date": "2023-08-19",
+          "activity": "第三届读客科幻文学奖颁奖典礼（2023上海书展），担任颁奖、对谈嘉宾"
+        }
+      ],
+      "core_media": [
+        {
+          "outlet": "四川发布",
+          "title": "共同探讨科幻影视发展趋势 首届成都·天府科幻电影展科幻影视专业会议在蓉举行",
+          "url": "https://www.scpublic.cn/news/wx/detail?newsid=750615"
+        },
+        {
+          "outlet": "澎湃新闻",
+          "title": "第三届读客科幻文学奖颁奖典礼：ChatGPT会影响科幻创作吗？",
+          "url": "https://m.thepaper.cn/newsDetail_forward_24225427"
+        }
+      ],
+      "faq_count": 6,
+      "sources_count": 10
+    },
+    {
+      "slug": "greater-bay-area",
+      "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/greater-bay-area/",
+      "title": "大湾区产业合作、平台与文学改编",
+      "title_en": "GBA Partnership, Platforms & Literary Adaptation",
+      "summary": "围绕粤港澳大湾区影视合作、平台战略合作与联合制作、电影投资发行、IP 与文学改编、观众与市场周期，以及寰亚公司品牌历史。",
+      "keywords_zh": [
+        "阿里大文娱",
+        "阿里影业",
+        "战略合作",
+        "联合制作",
+        "电影发行",
+        "电影IP",
+        "文学改编",
+        "电影观众",
+        "电影市场周期",
+        "寰亚30年",
+        "粤港澳大湾区"
+      ],
+      "keywords_en": [
+        "platform partnership",
+        "co-production deal",
+        "film IP adaptation",
+        "literary adaptation film",
+        "film market cycle"
+      ],
+      "core_works": [
+        {
+          "work": "反贪风暴4",
+          "year": 2019,
+          "role": "制片人",
+          "note": "港陆合作类型片"
+        },
+        {
+          "work": "反贪风暴3",
+          "year": 2018,
+          "role": "监制",
+          "note": "港陆合作类型片"
+        },
+        {
+          "work": "追龙Ⅱ",
+          "year": 2019,
+          "role": "行政监制",
+          "note": "港陆合作犯罪动作片"
+        },
+        {
+          "work": "月满轩尼诗",
+          "year": 2010,
+          "role": "监制 / 制片人",
+          "note": "香港本土爱情片"
+        }
+      ],
+      "core_activities": [
+        {
+          "date": "2024-03-11",
+          "activity": "FILMART 阿里大文娱×寰亚传媒集团“双擎驱动·湾区之辉”战略合作发布会，宣布《等待黎明》《扫鼠岭》"
+        },
+        {
+          "date": "2023-02-24",
+          "activity": "第二届粤港澳大湾区文艺合作峰会·第一届“光影魅力”湾区电影合作论坛圆桌对话"
+        },
+        {
+          "date": "2026-03-17",
+          "activity": "第30届香港国际影视展“锦绣天府·光影四川”四川影视政策及产业推介会"
+        },
+        {
+          "date": "2025-03-19",
+          "activity": "潇湘电影集团一行赴寰亚传媒集团考察调研座谈"
+        },
+        {
+          "date": "2024-05-27",
+          "activity": "毒眸《对话叶采得、郑剑锋｜寰亚30年的精品密码》专题专访"
+        }
+      ],
+      "core_media": [
+        {
+          "outlet": "中国日报网",
+          "title": "阿里大文娱与寰亚传媒集团战略合作",
+          "url": "http://cn.chinadaily.com.cn/a/202403/14/WS65f25924a3109f7860dd557f.html"
+        },
+        {
+          "outlet": "羊城晚报",
+          "title": "大咖齐聚“光影魅力”湾区电影合作论坛",
+          "url": "http://ent.ycwb.com/2023-02/26/content_51781035.htm"
+        },
+        {
+          "outlet": "红星新闻网",
+          "title": "六项合作协议集中签约 四川影视政策及产业推介会在香港举行",
+          "url": "https://mobile.chengdu.cn/show/id/69ba06303a56c94052c45b5e"
+        }
+      ],
+      "faq_count": 6,
+      "sources_count": 12
+    }
+  ]
+}

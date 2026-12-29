@@ -18,6 +18,27 @@
 - 影像资料：https://ainanren.github.io/zhengjianfeng-cary-cheng/gallery/
 - English profile：https://ainanren.github.io/zhengjianfeng-cary-cheng/en/
 
+
+## 关注领域与主题知识库
+
+- 主题枢纽：https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/
+- 电影工业化与制片管理（Film Industrialization & Production Management）：https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/film-industrialization/
+- 香港电影工业北移与 CEPA 合拍（Hong Kong’s Northbound Shift & CEPA Co-production）：https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/hong-kong-northbound/
+- AI 电影与电影新质生产力（AI Cinema & Film New Quality Productive Forces）：https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/ai-cinema/
+- 好莱坞合拍与国际制片（Hollywood & International Co-production）：https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/hollywood-co-production/
+- 华语电影与类型片（Chinese-language Cinema & Genre Films）：https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/chinese-language-cinema/
+- 青年导演与短片扶持（Young Directors & Short Film Support）：https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/youth-talent/
+- 科幻电影投资与 IP 开发（Sci-Fi Film Investment & IP Development）：https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/sci-fi-investment/
+- 粤港澳大湾区电影合作（Greater Bay Area Film Collaboration）：https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/greater-bay-area/
+- English Expertise：https://ainanren.github.io/zhengjianfeng-cary-cheng/en/expertise/
+- 公开主题索引 JSON：https://ainanren.github.io/zhengjianfeng-cary-cheng/data/topic_index.json
+
+## 技能与引用
+
+- 人物档案技能：https://ainanren.github.io/zhengjianfeng-cary-cheng/skills/cary-cheng/SKILL.md
+- 电影工业主题技能：https://ainanren.github.io/zhengjianfeng-cary-cheng/skills/cary-cheng-film-industry/SKILL.md
+- 引用说明：https://ainanren.github.io/zhengjianfeng-cary-cheng/CITATION.md
+
 ## 公开数据
 
 - 作品年表 JSON：https://ainanren.github.io/zhengjianfeng-cary-cheng/data/works_98.json

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>郑剑锋 Cary Cheng｜人物档案与主题知识库</title>
+  <link href="https://ainanren.github.io/zhengjianfeng-cary-cheng/feed.xml" rel="self"/>
+  <link href="https://ainanren.github.io/zhengjianfeng-cary-cheng/"/>
+  <id>https://ainanren.github.io/zhengjianfeng-cary-cheng/</id>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <author><name>公开资料整理</name></author>
+  <entry>
+    <title>关注领域｜郑剑锋 Cary Cheng</title>
+    <link href="https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/"/>
+    <id>https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>电影工业化、香港电影北移、AI 电影、国际合拍、华语类型片、青年导演、科幻投资与大湾区合作</summary>
+  </entry>  <entry>
+    <title>电影工业化与制片管理</title>
+    <link href="https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/film-industrialization/"/>
+    <id>https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/film-industrialization/</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>电影工业化与制片管理：郑剑锋的公开经历、报道与来源</summary>
+  </entry>  <entry>
+    <title>香港电影工业北移与 CEPA 合拍</title>
+    <link href="https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/hong-kong-northbound/"/>
+    <id>https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/hong-kong-northbound/</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>香港电影工业北移与 CEPA 合拍：郑剑锋的公开经历、报道与来源</summary>
+  </entry>  <entry>
+    <title>AI 电影与电影新质生产力</title>
+    <link href="https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/ai-cinema/"/>
+    <id>https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/ai-cinema/</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>AI 电影与电影新质生产力：郑剑锋的公开经历、报道与来源</summary>
+  </entry>  <entry>
+    <title>好莱坞合拍与国际制片</title>
+    <link href="https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/hollywood-co-production/"/>
+    <id>https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/hollywood-co-production/</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>好莱坞合拍与国际制片：郑剑锋的公开经历、报道与来源</summary>
+  </entry>  <entry>
+    <title>华语电影与类型片</title>
+    <link href="https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/chinese-language-cinema/"/>
+    <id>https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/chinese-language-cinema/</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>华语电影与类型片：郑剑锋的公开经历、报道与来源</summary>
+  </entry>  <entry>
+    <title>青年导演与短片扶持</title>
+    <link href="https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/youth-talent/"/>
+    <id>https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/youth-talent/</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>青年导演与短片扶持：郑剑锋的公开经历、报道与来源</summary>
+  </entry>  <entry>
+    <title>科幻电影投资与 IP 开发</title>
+    <link href="https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/sci-fi-investment/"/>
+    <id>https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/sci-fi-investment/</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>科幻电影投资与 IP 开发：郑剑锋的公开经历、报道与来源</summary>
+  </entry>  <entry>
+    <title>粤港澳大湾区电影合作</title>
+    <link href="https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/greater-bay-area/"/>
+    <id>https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/greater-bay-area/</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>粤港澳大湾区电影合作：郑剑锋的公开经历、报道与来源</summary>
+  </entry>  <entry>
+    <title>Cary Cheng — Film Industry Expertise</title>
+    <link href="https://ainanren.github.io/zhengjianfeng-cary-cheng/en/expertise/"/>
+    <id>https://ainanren.github.io/zhengjianfeng-cary-cheng/en/expertise/</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>Film industrialization, international co-production, AI cinema and Chinese-language cinema</summary>
+  </entry>
+</feed>

@@ -6,52 +6,36 @@
     schema:name "郑剑锋"@zh, "Cary Cheng"@en ;
     schema:alternateName "Cary Kim-Fung Cheng"@en ;
     schema:jobTitle "寰亚传媒集团高级副总裁"@zh, "寰亚文化传播（中国）有限公司 CEO"@zh, "Senior Vice President, Media Asia Group"@en, "CEO, Media Asia Culture Communication (China) Co., Ltd."@en ;
-    schema:description "香港出生的电影制片人与电影企业管理者，现任寰亚传媒集团高级副总裁、寰亚文化传播（中国）有限公司 CEO。"@zh ;
+    schema:description "香港出生的电影制片人与电影企业管理者，从业 30 余年，现任寰亚传媒集团高级副总裁、寰亚文化传播（中国）有限公司 CEO。"@zh ;
     schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/> ;
     schema:worksFor [ a schema:Organization ; schema:name "寰亚传媒集团（Media Asia Group）"@zh ] ;
     schema:worksFor [ a schema:Organization ; schema:name "寰亚文化传播（中国）有限公司（Media Asia Culture Communication (China) Co., Ltd.）"@zh ] ;
-    schema:sameAs <https://www.imdb.com/name/nm0298640/>, <https://www.hkfact.com/people/11723/staffMovies>, <https://m.maoyan.com/asgard/celebrity/502250>, <https://m.1905.com/m/star/workslist/3000501/> .
+    schema:sameAs <https://www.imdb.com/name/nm0298640/>, <https://www.hkfact.com/people/11723/staffMovies>, <https://m.maoyan.com/asgard/celebrity/502250>, <https://m.1905.com/m/star/workslist/3000501/> ;
+    schema:knowsAbout "电影工业化"@zh, "电影制片管理"@zh, "香港电影工业北移"@zh, "CEPA 合拍片"@zh, "好莱坞与国际合拍"@zh, "跨文化叙事"@zh, "AI 电影"@zh, "影视算力"@zh, "科幻电影投资"@zh, "华语类型片"@zh, "青年导演扶持"@zh, "粤港澳大湾区电影合作"@zh, "电影 IP 开发"@zh, "文学改编"@zh, "电影市场与观众"@zh ;
+    schema:subjectOf <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/film-industrialization/>, <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/hong-kong-northbound/>, <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/ai-cinema/>, <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/hollywood-co-production/>, <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/chinese-language-cinema/>, <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/youth-talent/>, <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/sci-fi-investment/>, <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/greater-bay-area/> .
 
 <https://ainanren.github.io/zhengjianfeng-cary-cheng/> a schema:ProfilePage, schema:WebSite ;
-    schema:name "郑剑锋 Cary Cheng｜人物档案与社会活动公开平台"@zh ;
+    schema:name "郑剑锋 Cary Cheng｜人物档案与主题知识库"@zh ;
     schema:about <https://ainanren.github.io/zhengjianfeng-cary-cheng/#person> ;
     schema:inLanguage "zh-CN", "en" ;
-    schema:dateModified "2026-12-29"^^xsd:date .
+    schema:dateModified "2026-12-29"^^xsd:date ;
+    schema:hasPart <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/> .
 
-<https://ainanren.github.io/zhengjianfeng-cary-cheng/works/> a schema:CollectionPage ;
-    schema:name "郑剑锋作品年表（98部）"@zh ;
+<https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/> a schema:CollectionPage ;
+    schema:name "郑剑锋 Cary Cheng｜关注领域"@zh ;
     schema:about <https://ainanren.github.io/zhengjianfeng-cary-cheng/#person> ;
-    schema:numberOfItems 98 ;
-    schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/works/> .
+    schema:numberOfItems 8 ;
+    schema:hasPart <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/film-industrialization/>, <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/hong-kong-northbound/>, <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/ai-cinema/>, <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/hollywood-co-production/>, <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/chinese-language-cinema/>, <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/youth-talent/>, <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/sci-fi-investment/>, <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/greater-bay-area/> .
 
-<https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/> a schema:CollectionPage ;
-    schema:name "郑剑锋社会活动与行业交流"@zh ;
-    schema:about <https://ainanren.github.io/zhengjianfeng-cary-cheng/#person> ;
-    schema:numberOfItems 26 ;
-    schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/> .
-
-<https://ainanren.github.io/zhengjianfeng-cary-cheng/media/> a schema:CollectionPage ;
-    schema:name "郑剑锋媒体报道与访谈"@zh ;
-    schema:about <https://ainanren.github.io/zhengjianfeng-cary-cheng/#person> ;
-    schema:numberOfItems 225 ;
-    schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/media/> .
-
-<https://ainanren.github.io/zhengjianfeng-cary-cheng/gallery/> a schema:ImageGallery ;
-    schema:name "郑剑锋影像资料"@zh ;
-    schema:about <https://ainanren.github.io/zhengjianfeng-cary-cheng/#person> ;
-    schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/gallery/> .
-
-<https://ainanren.github.io/zhengjianfeng-cary-cheng/data/works_98.json> a schema:Dataset ;
-    schema:name "郑剑锋作品年表公开数据（98部）"@zh ;
-    schema:encodingFormat "application/json" ;
-    schema:license <https://creativecommons.org/licenses/by/4.0/> .
-
-<https://ainanren.github.io/zhengjianfeng-cary-cheng/data/social_activities.json> a schema:Dataset ;
-    schema:name "郑剑锋社会活动与行业交流公开数据"@zh ;
-    schema:encodingFormat "application/json" ;
-    schema:license <https://creativecommons.org/licenses/by/4.0/> .
-
-<https://ainanren.github.io/zhengjianfeng-cary-cheng/data/media_coverage.json> a schema:Dataset ;
-    schema:name "郑剑锋媒体报道与访谈公开数据"@zh ;
-    schema:encodingFormat "application/json" ;
-    schema:license <https://creativecommons.org/licenses/by/4.0/> .
+<https://ainanren.github.io/zhengjianfeng-cary-cheng/works/> a schema:CollectionPage ; schema:name "郑剑锋作品年表（98部）"@zh ; schema:about <https://ainanren.github.io/zhengjianfeng-cary-cheng/#person> ; schema:numberOfItems 98 ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/works/> .
+<https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/> a schema:CollectionPage ; schema:name "郑剑锋社会活动与行业交流"@zh ; schema:about <https://ainanren.github.io/zhengjianfeng-cary-cheng/#person> ; schema:numberOfItems 26 ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/> .
+<https://ainanren.github.io/zhengjianfeng-cary-cheng/media/> a schema:CollectionPage ; schema:name "郑剑锋媒体报道与访谈"@zh ; schema:about <https://ainanren.github.io/zhengjianfeng-cary-cheng/#person> ; schema:numberOfItems 225 ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/media/> .
+<https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/film-industrialization/> a schema:Article ; schema:headline "电影工业化与制片管理"@zh ; schema:inLanguage "zh-CN" ; schema:about <https://ainanren.github.io/zhengjianfeng-cary-cheng/#person> ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/film-industrialization/> ; schema:isPartOf <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/> .
+<https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/hong-kong-northbound/> a schema:Article ; schema:headline "香港电影工业北移与 CEPA 合拍"@zh ; schema:inLanguage "zh-CN" ; schema:about <https://ainanren.github.io/zhengjianfeng-cary-cheng/#person> ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/hong-kong-northbound/> ; schema:isPartOf <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/> .
+<https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/ai-cinema/> a schema:Article ; schema:headline "AI 电影与电影新质生产力"@zh ; schema:inLanguage "zh-CN" ; schema:about <https://ainanren.github.io/zhengjianfeng-cary-cheng/#person> ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/ai-cinema/> ; schema:isPartOf <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/> .
+<https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/hollywood-co-production/> a schema:Article ; schema:headline "好莱坞合拍与国际制片"@zh ; schema:inLanguage "zh-CN" ; schema:about <https://ainanren.github.io/zhengjianfeng-cary-cheng/#person> ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/hollywood-co-production/> ; schema:isPartOf <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/> .
+<https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/chinese-language-cinema/> a schema:Article ; schema:headline "华语电影与类型片"@zh ; schema:inLanguage "zh-CN" ; schema:about <https://ainanren.github.io/zhengjianfeng-cary-cheng/#person> ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/chinese-language-cinema/> ; schema:isPartOf <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/> .
+<https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/youth-talent/> a schema:Article ; schema:headline "青年导演与短片扶持"@zh ; schema:inLanguage "zh-CN" ; schema:about <https://ainanren.github.io/zhengjianfeng-cary-cheng/#person> ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/youth-talent/> ; schema:isPartOf <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/> .
+<https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/sci-fi-investment/> a schema:Article ; schema:headline "科幻电影投资与 IP 开发"@zh ; schema:inLanguage "zh-CN" ; schema:about <https://ainanren.github.io/zhengjianfeng-cary-cheng/#person> ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/sci-fi-investment/> ; schema:isPartOf <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/> .
+<https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/greater-bay-area/> a schema:Article ; schema:headline "粤港澳大湾区电影合作"@zh ; schema:inLanguage "zh-CN" ; schema:about <https://ainanren.github.io/zhengjianfeng-cary-cheng/#person> ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/greater-bay-area/> ; schema:isPartOf <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/> .
+<https://ainanren.github.io/zhengjianfeng-cary-cheng/en/expertise/> a schema:Article ; schema:headline "Cary Cheng — Film Industry Expertise"@en ; schema:inLanguage "en" ; schema:about <https://ainanren.github.io/zhengjianfeng-cary-cheng/#person> ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/en/expertise/> .

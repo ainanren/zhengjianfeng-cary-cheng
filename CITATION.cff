@@ -1,19 +1,10 @@
 cff-version: 1.2.0
-title: "郑剑锋（Cary Cheng）人物档案与社会活动公开平台"
-message: "如使用本页资料，请引用以下条目。"
-type: website
+message: "If you cite this public profile and topic knowledge base, please use the metadata below."
+title: "郑剑锋（Cary Cheng）人物档案与主题知识库"
+type: dataset
 authors:
-  - name: "郑剑锋（Cary Cheng）人物档案与社会活动公开平台"
+  - name: "郑剑锋人物档案与主题知识库（公开资料整理）"
+date-released: 2026-12-29
 url: "https://ainanren.github.io/zhengjianfeng-cary-cheng/"
-repository-code: "https://github.com/ainanren/zhengjianfeng-cary-cheng"
 license: CC-BY-4.0
-abstract: "郑剑锋（Cary Cheng）人物档案与社会活动公开平台，整理其公开人物资料、98部作品年表与海报、社会活动与行业交流、媒体报道与访谈及英文简介。"
-keywords:
-  - 郑剑锋
-  - Cary Cheng
-  - 电影制片人
-  - 寰亚传媒集团
-  - 作品年表
-  - 社会活动
-  - 媒体报道
-date-released: "2026-12-29"
+abstract: "郑剑锋（Cary Cheng）公开人物档案：98 部署名作品、26 项社会活动、225 条公开报道，以及 8 个产业主题（电影工业化、香港电影北移与 CEPA 合拍、AI 电影、好莱坞与国际合拍、华语类型片、青年导演扶持、科幻电影投资、粤港澳大湾区电影合作）。"

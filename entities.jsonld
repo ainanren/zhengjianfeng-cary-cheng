@@ -13,7 +13,7 @@
         "寰亚传媒集团高级副总裁",
         "寰亚文化传播（中国）有限公司 CEO"
       ],
-      "description": "香港出生的电影制片人与电影企业管理者，现任寰亚传媒集团高级副总裁、寰亚文化传播（中国）有限公司 CEO。",
+      "description": "香港出生的电影制片人与电影企业管理者，从业 30 余年，现任寰亚传媒集团高级副总裁、寰亚文化传播（中国）有限公司 CEO。",
       "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/",
       "worksFor": [
         {
@@ -32,17 +32,69 @@
         "https://m.1905.com/m/star/workslist/3000501/"
       ],
       "knowsAbout": [
+        "电影工业化",
+        "电影制片管理",
+        "香港电影工业北移",
+        "CEPA 合拍片",
+        "好莱坞与国际合拍",
+        "跨文化叙事",
+        "AI 电影",
+        "影视算力",
+        "科幻电影投资",
         "华语类型片",
-        "合拍片",
         "青年导演扶持",
         "粤港澳大湾区电影合作",
-        "电影制片管理"
+        "电影 IP 开发",
+        "文学改编",
+        "电影市场与观众"
+      ],
+      "subjectOf": [
+        {
+          "@type": "Article",
+          "name": "电影工业化与制片管理",
+          "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/film-industrialization/"
+        },
+        {
+          "@type": "Article",
+          "name": "香港电影工业北移与 CEPA 合拍",
+          "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/hong-kong-northbound/"
+        },
+        {
+          "@type": "Article",
+          "name": "AI 电影与电影新质生产力",
+          "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/ai-cinema/"
+        },
+        {
+          "@type": "Article",
+          "name": "好莱坞合拍与国际制片",
+          "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/hollywood-co-production/"
+        },
+        {
+          "@type": "Article",
+          "name": "华语电影与类型片",
+          "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/chinese-language-cinema/"
+        },
+        {
+          "@type": "Article",
+          "name": "青年导演与短片扶持",
+          "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/youth-talent/"
+        },
+        {
+          "@type": "Article",
+          "name": "科幻电影投资与 IP 开发",
+          "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/sci-fi-investment/"
+        },
+        {
+          "@type": "Article",
+          "name": "粤港澳大湾区电影合作",
+          "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/greater-bay-area/"
+        }
       ]
     },
     {
       "@type": "WebSite",
       "@id": "https://ainanren.github.io/zhengjianfeng-cary-cheng/#website",
-      "name": "郑剑锋 Cary Cheng｜人物档案与社会活动公开平台",
+      "name": "郑剑锋 Cary Cheng｜人物档案与主题知识库",
       "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/",
       "inLanguage": [
         "zh-CN",
@@ -126,6 +178,57 @@
         "@id": "https://ainanren.github.io/zhengjianfeng-cary-cheng/#person"
       },
       "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/#collection",
+      "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/",
+      "name": "郑剑锋 Cary Cheng｜关注领域",
+      "about": {
+        "@id": "https://ainanren.github.io/zhengjianfeng-cary-cheng/#person"
+      },
+      "hasPart": [
+        {
+          "@type": "Article",
+          "name": "电影工业化与制片管理",
+          "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/film-industrialization/"
+        },
+        {
+          "@type": "Article",
+          "name": "香港电影工业北移与 CEPA 合拍",
+          "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/hong-kong-northbound/"
+        },
+        {
+          "@type": "Article",
+          "name": "AI 电影与电影新质生产力",
+          "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/ai-cinema/"
+        },
+        {
+          "@type": "Article",
+          "name": "好莱坞合拍与国际制片",
+          "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/hollywood-co-production/"
+        },
+        {
+          "@type": "Article",
+          "name": "华语电影与类型片",
+          "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/chinese-language-cinema/"
+        },
+        {
+          "@type": "Article",
+          "name": "青年导演与短片扶持",
+          "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/youth-talent/"
+        },
+        {
+          "@type": "Article",
+          "name": "科幻电影投资与 IP 开发",
+          "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/sci-fi-investment/"
+        },
+        {
+          "@type": "Article",
+          "name": "粤港澳大湾区电影合作",
+          "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/greater-bay-area/"
+        }
+      ]
     }
   ]
 }

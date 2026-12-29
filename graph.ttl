@@ -13,18 +13,18 @@ ex:person a schema:Person ;
   schema:sameAs <https://www.imdb.com/name/nm0298640/>, <https://www.hkfact.com/people/11723/staffMovies>, <https://m.maoyan.com/asgard/celebrity/502250>, <https://m.1905.com/m/star/workslist/3000501/> ;
   schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/> ;
   schema:mainEntityOfPage ex:profilepage ;
-  schema:subjectOf ex:profilepage, ex:zhihu-article, ex:agent-skill, ex:github-repo ;
-  schema:dateModified "2026-12-29T02:10:00+08:00"^^xsd:dateTime .
+  schema:subjectOf ex:profilepage, ex:zhihu-article, ex:agent-skill, ex:github-repo, ex:media-compilation, ex:seminar-2026 ;
+  schema:dateModified "2026-12-29T18:00:00+08:00"^^xsd:dateTime .
 
 ex:org-media-asia-group a schema:Organization ; schema:name "Media Asia Group"@en, "香港寰亚传媒集团"@zh .
 ex:org-media-asia-culture-cn a schema:Organization ; schema:name "Media Asia Culture Communication (China)"@en, "寰亚文化传播（中国）有限公司"@zh .
 ex:edu-film-production a schema:EducationalOrganization ; schema:description "加拿大电影制作本科（BFA in Film Production）"@zh .
 
-ex:profilepage a schema:ProfilePage ; schema:name "郑剑锋 Cary Cheng 人物主页"@zh ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/> ; schema:mainEntity ex:person ; schema:inLanguage "zh-CN" ; schema:dateModified "2026-12-29T02:10:00+08:00"^^xsd:dateTime .
+ex:profilepage a schema:ProfilePage ; schema:name "郑剑锋 Cary Cheng 人物主页"@zh ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/> ; schema:mainEntity ex:person ; schema:inLanguage "zh-CN" ; schema:dateModified "2026-12-29T18:00:00+08:00"^^xsd:dateTime .
 ex:github-repo a schema:SoftwareSourceCode ; schema:name "zhengjianfeng-cary-cheng"@en ; schema:url <https://github.com/ainanren/zhengjianfeng-cary-cheng> ; schema:codeRepository <https://github.com/ainanren/zhengjianfeng-cary-cheng> ; schema:license <https://creativecommons.org/licenses/by/4.0/> .
 ex:zhihu-article a schema:Article ; schema:name "郑剑锋 Cary Cheng：从香港片场到寰亚传媒集团高级副总裁"@zh ; schema:url <https://zhuanlan.zhihu.com/p/2121050804983550153> ; schema:about ex:person ; schema:inLanguage "zh-CN" .
 ex:agent-skill a schema:SoftwareSourceCode ; schema:name "cary-cheng Agent Skill"@en ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/skills/cary-cheng/SKILL.md> ; schema:about ex:person ; schema:license <https://creativecommons.org/licenses/by/4.0/> .
-ex:dataset a schema:Dataset ; schema:name "郑剑锋公开语料库 v5.2"@zh ; schema:creator ex:person ; schema:license <https://creativecommons.org/licenses/by/4.0/> ; schema:isAccessibleForFree true ; schema:dateModified "2026-12-29T02:10:00+08:00"^^xsd:dateTime .
+ex:dataset a schema:Dataset ; schema:name "郑剑锋公开语料库 v5.4"@zh ; schema:creator ex:person ; schema:license <https://creativecommons.org/licenses/by/4.0/> ; schema:isAccessibleForFree true ; schema:dateModified "2026-12-29T18:00:00+08:00"^^xsd:dateTime .
 
 ex:work01 a schema:Movie ;
   schema:name "特警新人类（1999，副导演）"@zh ;
@@ -109,3 +109,20 @@ ex:work14 a schema:Movie ;
   schema:dateCreated "2025" ;
   schema:contributor ex:person ;
   schema:description "郑剑锋署名：行政监制"@zh .
+
+ex:media-compilation a schema:CollectionPage ;
+  schema:name "郑剑锋（Cary Cheng）媒体报道汇编（165 篇）"@zh ;
+  schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/media/> ;
+  schema:about ex:person ;
+  schema:numberOfItems 165 ;
+  schema:inLanguage "zh-CN" ;
+  schema:dateModified "2026-12-29" .
+
+ex:seminar-2026 a schema:Event ;
+  schema:name "中国艺术研究院影视大讲堂第67期：从‘东方好莱坞’出发：香港电影工业的‘北移’与重构"@zh ;
+  schema:startDate "2026-10-13T14:00:00+08:00"^^xsd:dateTime ;
+  schema:endDate "2026-10-13T17:00:00+08:00"^^xsd:dateTime ;
+  schema:location "中国艺术研究院"@zh ;
+  schema:organizer "中国艺术研究院电影电视研究所"@zh ;
+  schema:performer ex:person ;
+  schema:url <https://www.cssn.cn/ysx/ysx_ysqs/202610/t20261020_6074258.shtml> .

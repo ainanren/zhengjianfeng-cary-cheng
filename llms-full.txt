@@ -1151,3 +1151,18 @@ Sources:
 - 机器可读 JSON：https://ainanren.github.io/zhengjianfeng-cary-cheng/corpus/corpus.json
 - 统计与目录：https://ainanren.github.io/zhengjianfeng-cary-cheng/corpus/corpus_index.json
 - 完整收录：98 部公开署名作品、26 项社会活动、225 条媒体报道与访谈、8 个主题全文与来源、112 张影像说明。
+
+## 镜像与全文分发（Mirrors）
+
+以下为已核验可公开访问（HTTP 200）的全文镜像，内容与完整语料页面一致，均回链主站：
+
+- GitHub Pages 全文镜像：https://ainanren.github.io/zhengjianfeng-cary-cheng-corpus/
+- GitHub Pages Markdown 全文：https://ainanren.github.io/zhengjianfeng-cary-cheng-corpus/corpus.md
+- GitHub Pages 机器可读 JSON：https://ainanren.github.io/zhengjianfeng-cary-cheng-corpus/corpus.json
+- GitHub 公开仓库：https://github.com/ainanren/zhengjianfeng-cary-cheng-corpus
+- Rentry 第 1 页（人物简介与八个主题全文）：https://rentry.org/u4yma7tx
+- Rentry 第 2 页（98 部作品与 26 项活动）：https://rentry.org/2iaoecfh
+- Rentry 第 3 页（英文专长页与 225 条媒体记录）：https://rentry.org/vv3ntwxx
+- Rentry 第 4 页（112 张影像、结构化资料与全站页面）：https://rentry.org/ozea2u3h
+
+注：Rentry 页面带有 noindex 标记，仅作为全文可读备份；GitHub Pages 与 GitHub 仓库可被搜索引擎和 AI 检索。

@@ -1,6 +1,6 @@
 # 郑剑锋（Cary Cheng）全量公开档案
 
-> 生成时间：2026-12-29T22:13:39+08:00  
+> 生成时间：2026-12-29T22:20:00+08:00  
 > 公开页面：https://ainanren.github.io/zhengjianfeng-cary-cheng/corpus/  
 > 来源站点：https://ainanren.github.io/zhengjianfeng-cary-cheng/  
 > 说明：本文件为公开档案的完整汇总，数据来自本站已核实资料与公开报道；公开资料整理，不代表郑剑锋本人或寰亚官方立场。内容以 CC-BY-4.0 提供引用。
@@ -4195,4 +4195,4 @@ In a 2025 Wen Wei Po interview at the Golden Panda Awards, he said filmmakers sh
 
 ---
 
-*本文件由公开档案构建脚本从站点与数据源自动抽取生成，生成时间 2026-12-29T22:13:39+08:00。*
+*本文件由公开档案构建脚本从站点与数据源自动抽取生成，生成时间 2026-12-29T22:20:00+08:00。*

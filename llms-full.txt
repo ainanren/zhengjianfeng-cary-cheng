@@ -1142,3 +1142,12 @@ Sources:
 - China Daily Online (2024-03-14): Waiting for Dawn, Decoded, Sheep Without a Shepherd 3 and Other Titles Unveiled at FILMART http://cn.chinadaily.com.cn/a/202403/14/WS65f25924a3109f7860dd557f.html
 - Activity record (profile site) (2026-12-28): 2026 Ulanqab Film and Computing Power Industry Exchange https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/wulanchabu-2026/
 
+
+
+# 完整语料（全量公开档案）
+
+- 完整语料页面：https://ainanren.github.io/zhengjianfeng-cary-cheng/corpus/
+- Markdown 全文：https://ainanren.github.io/zhengjianfeng-cary-cheng/corpus/corpus.md
+- 机器可读 JSON：https://ainanren.github.io/zhengjianfeng-cary-cheng/corpus/corpus.json
+- 统计与目录：https://ainanren.github.io/zhengjianfeng-cary-cheng/corpus/corpus_index.json
+- 完整收录：98 部公开署名作品、26 项社会活动、225 条媒体报道与访谈、8 个主题全文与来源、112 张影像说明。

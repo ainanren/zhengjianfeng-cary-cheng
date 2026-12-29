@@ -39,3 +39,11 @@
 <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/sci-fi-investment/> a schema:Article ; schema:headline "科幻电影投资与 IP 开发"@zh ; schema:inLanguage "zh-CN" ; schema:about <https://ainanren.github.io/zhengjianfeng-cary-cheng/#person> ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/sci-fi-investment/> ; schema:isPartOf <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/> .
 <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/greater-bay-area/> a schema:Article ; schema:headline "粤港澳大湾区电影合作"@zh ; schema:inLanguage "zh-CN" ; schema:about <https://ainanren.github.io/zhengjianfeng-cary-cheng/#person> ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/greater-bay-area/> ; schema:isPartOf <https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/> .
 <https://ainanren.github.io/zhengjianfeng-cary-cheng/en/expertise/> a schema:Article ; schema:headline "Cary Cheng — Film Industry Expertise"@en ; schema:inLanguage "en" ; schema:about <https://ainanren.github.io/zhengjianfeng-cary-cheng/#person> ; schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/en/expertise/> .
+
+
+<https://ainanren.github.io/zhengjianfeng-cary-cheng/corpus/> a schema:CollectionPage, schema:Dataset ;
+    schema:name "郑剑锋（Cary Cheng）全量公开档案"@zh ;
+    schema:url <https://ainanren.github.io/zhengjianfeng-cary-cheng/corpus/> ;
+    schema:about <https://ainanren.github.io/zhengjianfeng-cary-cheng/#person> ;
+    schema:license <https://creativecommons.org/licenses/by/4.0/> ;
+    schema:distribution <https://ainanren.github.io/zhengjianfeng-cary-cheng/corpus/corpus.md>, <https://ainanren.github.io/zhengjianfeng-cary-cheng/corpus/corpus.json> .

@@ -131,6 +131,11 @@
       "type": "data",
       "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/data/media_coverage.json",
       "description": "媒体报道与访谈 JSON"
+    },
+    {
+      "type": "corpus",
+      "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/corpus/",
+      "description": "全量公开档案：人物简介、8 个主题全文与来源、98 部公开署名作品、26 项社会活动、225 条媒体报道与访谈、112 张影像说明；提供 corpus.md/corpus.json 下载。"
     }
   ]
 }

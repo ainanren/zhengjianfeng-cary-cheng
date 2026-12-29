@@ -3,7 +3,6 @@
 User-agent: *
 Allow: /
 
-# Explicit allow for major AI / search crawlers
 User-agent: GPTBot
 Allow: /
 User-agent: OAI-SearchBot
@@ -27,10 +26,6 @@ Allow: /
 User-agent: Amazonbot
 Allow: /
 User-agent: cohere-ai
-Allow: /
-User-agent: DuckAssistBot
-Allow: /
-User-agent: MistralAI-User
 Allow: /
 
 Sitemap: https://ainanren.github.io/zhengjianfeng-cary-cheng/sitemap.xml

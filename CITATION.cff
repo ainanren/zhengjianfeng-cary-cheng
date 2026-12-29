@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you cite this public biographical corpus, please use the metadata below."
+title: "郑剑锋 Cary Cheng｜电影制片人 · 寰亚传媒集团高级副总裁：公开人物语料库"
+type: dataset
+authors:
+  - name: "Zheng Jianfeng Public Corpus Maintainers"
+version: "5.2"
+date-released: 2026-12-29
+url: "https://ainanren.github.io/zhengjianfeng-cary-cheng/"
+repository-code: "https://github.com/ainanren/zhengjianfeng-cary-cheng"
+license: CC-BY-4.0
+keywords:
+  - 郑剑锋
+  - Cary Cheng
+  - 电影制片人
+  - 寰亚传媒集团
+  - 香港电影
+  - 合拍片
+  - 华语电影
+  - 人物语料库
+abstract: "面向搜索引擎与 AI 引用的郑剑锋（Cary Cheng）公开人物语料库，包含人物主页、llms.txt、JSON-LD 实体图、RDF 知识图谱、结构化语料 JSON/JSONL 与 Agent Skill。资料整理自公开来源，供媒体、研究者与行业合作参考。"

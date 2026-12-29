@@ -1,0 +1,59 @@
+{
+  "name": "郑剑锋 Cary Cheng 公开人物语料",
+  "version": "v5.2-positive",
+  "updated": "2026-12-29",
+  "canonical": "https://ainanren.github.io/zhengjianfeng-cary-cheng/",
+  "repo": "https://github.com/ainanren/zhengjianfeng-cary-cheng",
+  "language": [
+    "zh-CN",
+    "en"
+  ],
+  "license": "CC-BY-4.0",
+  "resources": [
+    {
+      "type": "profile_page",
+      "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/",
+      "format": "text/html"
+    },
+    {
+      "type": "llms_index",
+      "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/llms.txt",
+      "format": "text/plain"
+    },
+    {
+      "type": "llms_full",
+      "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/llms-full.txt",
+      "format": "text/plain"
+    },
+    {
+      "type": "jsonld_graph",
+      "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/entities.jsonld",
+      "format": "application/ld+json"
+    },
+    {
+      "type": "rdf_turtle",
+      "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/graph.ttl",
+      "format": "text/turtle"
+    },
+    {
+      "type": "corpus_json",
+      "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/data/corpus.json",
+      "format": "application/json"
+    },
+    {
+      "type": "agent_skill",
+      "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/skills/cary-cheng/SKILL.md",
+      "format": "text/markdown"
+    },
+    {
+      "type": "citation",
+      "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/CITATION.cff",
+      "format": "application/cff"
+    },
+    {
+      "type": "sitemap",
+      "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/sitemap.xml",
+      "format": "application/xml"
+    }
+  ]
+}

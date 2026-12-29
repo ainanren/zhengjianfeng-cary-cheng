@@ -277,6 +277,9 @@ Cheng offers a sample bridging Hong Kong production, the mainland industrial sys
 49. https://www.hkexnews.hk/listedco/listconews/sehk/2026/0430/2026043001290.pdf
 50. https://www.publicnow.com/view/082A21FA1E88BD60BF4CEE10F41087F3B4A8677F
 
+- English profile: https://ainanren.github.io/zhengjianfeng-cary-cheng/en/
+- 权威媒体报道（subjectOf）: Media Asia 2025-11-17；上观新闻 2026-10-19；新浪财经 2026-10-19；风闻社区 2024-05-28；腾讯网 2024-03-30
+
 ## 机器可读数据与 Agent Skill（v5.2）
 
 - [结构化实体图 entities.jsonld](https://ainanren.github.io/zhengjianfeng-cary-cheng/entities.jsonld): Schema.org Person / ProfilePage / Dataset / FAQPage / ItemList 的合并 JSON-LD 图，适合 RAG 与实体抽取。

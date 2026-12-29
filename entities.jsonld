@@ -62,7 +62,7 @@
       "mainEntityOfPage": {
         "@id": "https://ainanren.github.io/zhengjianfeng-cary-cheng/#profilepage"
       },
-      "dateModified": "2026-12-29T02:10:00+08:00",
+      "dateModified": "2026-12-29",
       "inLanguage": "zh-CN",
       "subjectOf": [
         {
@@ -80,6 +80,56 @@
           "@type": "CreativeWork",
           "name": "原始托管人物主页",
           "url": "https://fcny4c6cwzlj.doubao.link/app/app_17mvnj27caw"
+        },
+        {
+          "@type": "NewsArticle",
+          "headline": "第六届金鸡海峡两岸暨港澳青年短片季新湾流计划圆满结束 寰亚电影汇聚产业顶尖力量 推动粤港澳大湾区电影融合发展",
+          "url": "https://www.mediaasia.com/Zh-hans/News/Info/666/",
+          "datePublished": "2025-11-17",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Media Asia Group"
+          }
+        },
+        {
+          "@type": "NewsArticle",
+          "headline": "从“东方好莱坞”的辉煌到破局之路，专家探讨香港电影的“北移”与重构",
+          "url": "https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1196530&sid=11",
+          "datePublished": "2026-10-19",
+          "publisher": {
+            "@type": "Organization",
+            "name": "上观新闻"
+          }
+        },
+        {
+          "@type": "NewsArticle",
+          "headline": "中国艺术研究院影视大讲堂第67期“从‘东方好莱坞’出发：香港电影工业的‘北移’与重构”举办",
+          "url": "https://cj.sina.com.cn/articles/view/5953740931/162dee083067042em4?froms=ttmp",
+          "datePublished": "2026-10-19",
+          "publisher": {
+            "@type": "Organization",
+            "name": "新浪财经"
+          }
+        },
+        {
+          "@type": "NewsArticle",
+          "headline": "从《无间道》到《九龙城寨》，寰亚总在抓住时代脉搏",
+          "url": "https://user.guancha.cn/main/content?id=1240017",
+          "datePublished": "2024-05-28",
+          "publisher": {
+            "@type": "Organization",
+            "name": "风闻社区"
+          }
+        },
+        {
+          "@type": "NewsArticle",
+          "headline": "讲好新时代港澳故事、中国故事",
+          "url": "https://news.qq.com/rain/a/20240330A027MT00",
+          "datePublished": "2024-03-30",
+          "publisher": {
+            "@type": "Organization",
+            "name": "腾讯网"
+          }
         }
       ]
     },
@@ -94,7 +144,7 @@
       },
       "inLanguage": "zh-CN",
       "dateCreated": "2026-12-28",
-      "dateModified": "2026-12-29T02:10:00+08:00",
+      "dateModified": "2026-12-29",
       "datePublished": "2026-12-28T19:30:00+08:00",
       "isPartOf": {
         "@id": "https://ainanren.github.io/zhengjianfeng-cary-cheng/#website"

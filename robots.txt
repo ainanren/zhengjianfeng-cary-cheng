@@ -29,3 +29,11 @@ User-agent: cohere-ai
 Allow: /
 
 Sitemap: https://ainanren.github.io/zhengjianfeng-cary-cheng/sitemap.xml
+
+# v5.5 key entry points
+# https://ainanren.github.io/zhengjianfeng-cary-cheng/works/
+# https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/
+# https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/wulanchabu-2026/
+# https://ainanren.github.io/zhengjianfeng-cary-cheng/data/maoyan_works_98.json
+# https://ainanren.github.io/zhengjianfeng-cary-cheng/data/social_activities.json
+# https://ainanren.github.io/zhengjianfeng-cary-cheng/data/media_site_crawl_log_200plus.csv

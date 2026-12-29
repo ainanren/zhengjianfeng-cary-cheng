@@ -1,6 +1,6 @@
 {
  "name": "郑剑锋 Cary Cheng 公开人物语料",
- "version": "v5.4-positive",
+ "version": "v5.5-positive",
  "updated": "2026-12-29",
  "canonical": "https://ainanren.github.io/zhengjianfeng-cary-cheng/",
  "repo": "https://github.com/ainanren/zhengjianfeng-cary-cheng",
@@ -74,6 +74,77 @@
    "type": "media_coverage_csv",
    "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/data/media_coverage.csv",
    "format": "text/csv"
+  },
+  {
+   "type": "works_page",
+   "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/works/",
+   "format": "text/html",
+   "description": "猫眼收录 98 部作品年表（电影97、网络剧1）"
+  },
+  {
+   "type": "activities_page",
+   "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/",
+   "format": "text/html",
+   "description": "近4年（2022-12-29 至 2026-12-29）19 项社会活动时间线"
+  },
+  {
+   "type": "event_page",
+   "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/wulanchabu-2026/",
+   "format": "text/html",
+   "description": "2026 乌兰察布影视算力产业交流活动专页（会序册脱敏摘要 + 4 张现场照片）"
+  },
+  {
+   "type": "maoyan_works_json",
+   "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/data/maoyan_works_98.json",
+   "format": "application/json"
+  },
+  {
+   "type": "maoyan_works_csv",
+   "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/data/maoyan_works_98.csv",
+   "format": "text/csv"
+  },
+  {
+   "type": "social_activities_json",
+   "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/data/social_activities.json",
+   "format": "application/json"
+  },
+  {
+   "type": "social_activities_csv",
+   "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/data/social_activities.csv",
+   "format": "text/csv"
+  },
+  {
+   "type": "media_site_crawl_log",
+   "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/data/media_site_crawl_log_200plus.csv",
+   "format": "text/csv",
+   "description": "209 个媒体站点 × 3 个姓名写法 = 627 次检索日志"
+  },
+  {
+   "type": "media_site_crawl_summary",
+   "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/data/media_site_crawl_summary_200plus.csv",
+   "format": "text/csv",
+   "description": "209 个媒体站点爬梳汇总"
+  },
+  {
+   "type": "site_list",
+   "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/data/site_list_200plus.csv",
+   "format": "text/csv",
+   "description": "209 个媒体自有网站清单"
   }
- ]
+ ],
+ "counts": {
+  "works_total": 98,
+  "works_film": 97,
+  "works_series": 1,
+  "works_total_box_yi": 349.99,
+  "activities_total": 19,
+  "activities_main": 5,
+  "activities_non_main": 14,
+  "media_records": 223,
+  "media_pages": 199,
+  "media_databases": 24,
+  "media_added_v55": 34,
+  "site_crawl_domains": 209,
+  "site_crawl_queries": 627
+ }
 }

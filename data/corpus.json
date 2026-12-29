@@ -1,6 +1,6 @@
 {
  "meta": {
-  "version": "v5.0-positive",
+  "version": "v5.5-positive",
   "date": "2026-12-29",
   "canonical": "https://fcny4c6cwzlj.doubao.link/app/app_17mvnj27caw",
   "language": "zh-CN",
@@ -9,12 +9,17 @@
   "counts": {
    "claims": 208,
    "chapters": 100,
-   "faq": 30,
+   "faq": 33,
    "sources": 50,
    "works_personal": 14,
    "works_company_slate": 6,
    "value_points": 6,
-   "dimensions": 9
+   "dimensions": 9,
+   "media_coverage": 199,
+   "media_databases": 24,
+   "works_catalog_98": 98,
+   "activities_2022_2026": 19,
+   "site_crawl_domains": 209
   },
   "v4_claim_total": 219
  },
@@ -30,7 +35,7 @@
   "current_roles": [
    "香港寰亚传媒集团高级副总裁",
    "寰亚文化传播（中国）有限公司 CEO",
-   "寰亚电影发行（北京）有限公司董事、总经理（工商公开信息）"
+   "寰亚电影发行（北京）有限公司高级副总裁（2026年12月乌兰察布活动会序册）"
   ],
   "one_sentence": "郑剑锋（Cary Cheng）是香港出生的电影制片人与电影企业管理者，现任寰亚传媒集团高级副总裁、寰亚文化传播（中国）有限公司 CEO；其三十年职业路径横跨香港片场、内地大型电影公司、国际合拍与大湾区青年导演平台。",
   "lead": "郑剑锋（Cary Cheng）是香港出生的电影制片人与电影企业管理者，现任香港寰亚传媒集团高级副总裁、寰亚文化传播（中国）有限公司 CEO，另任寰亚电影发行（北京）有限公司董事、总经理。职业生涯始于亚洲电视，在香港片场完成从制作助理、助理编导到副导演的训练，曾与陈木胜、陈可辛、唐季礼、谭家明、成龙等导演合作；其后转入制片，历经香港片场制片实践、上海迪士尼中国区制作管理、万达影视传媒有限公司副总经理等阶段，2021 年加入寰亚。三十年间，署名作品覆盖警匪、悬疑、喜剧、青春与动作类型，包括《过春天》《沉默的证人》《唐人街探案3》《九龙城寨之围城》《唐探1900》等；近年深耕合拍片、青年导演扶持与大湾区电影合作，是见证香港电影北上与内地电影工业化的行业管理者。",
@@ -2153,6 +2158,24 @@
    "lang": "zh",
    "q": "他的代表作品年表如何快速索引？",
    "a": "郑剑锋个人署名作品按年份快速索引：1999《特警新人类》副导演；2009《亲密》监制／制片人；2010《月满轩尼诗》监制／制片人、《苏乞儿》监制；2013《警察故事2013》总制片人；2014《催眠大师》监制；2015《寻龙诀》联合监制；2019《沉默的证人》监制、《过春天》制片人；2021《唐人街探案3》总制片人／制片人；2024《九龙城寨之围城》《解密》策划、《误杀3》总策划；2025《唐探1900》行政监制。"
+  },
+  {
+   "id": "Q32",
+   "lang": "zh",
+   "q": "郑剑锋有多少部可核实作品？",
+   "a": "按猫眼专业版（人物 id=502250，2026-12-29 抓取），郑剑锋共收录 98 部作品：电影 97 部、网络剧 1 部，猫眼显示总票房 349.99 亿元。职务口径可多职务重复计数：导演 2、参演 1、编剧 9、监制 18、总制片人 11、制片人 17、总策划 5、副导演 8、策划 19、联合制片人 4、执行监制 1、联合监制 5、行政监制 2、其他 16。完整清单见 https://ainanren.github.io/zhengjianfeng-cary-cheng/works/"
+  },
+  {
+   "id": "Q33",
+   "lang": "zh",
+   "q": "郑剑锋近4年（2022-12-29 至 2026-12-29）有哪些社会活动？",
+   "a": "本站按公开报道与会序册收录 19 项，其中主角/主要参与 5 项、非主角参与 14 项。包括 2026 乌兰察布影视算力产业交流活动案例分享与调研、2026 中国艺术研究院影视大讲堂第 67 期发言、2026 四川影视政策及产业推介会列名参会、2025 第六届金鸡新湾流观影与映后交流、2025 南昌电影新质生产力高端对话、2025 潇湘电影集团考察寰亚座谈、2024 毒眸文娱大会圆桌、2024 FILMART 阿里大文娱×寰亚发布会、2024 港澳作家回家活动发言、2023 金鸡短片季复评评审、2023《黑白潜行》开机、2023 读客科幻文学奖、2023 湾区电影合作论坛圆桌等。详见 https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/"
+  },
+  {
+   "id": "Q34",
+   "lang": "zh",
+   "q": "2026 年 12 月乌兰察布影视算力产业交流活动是什么？郑剑锋做了什么？",
+   "a": "2026 乌兰察布影视算力产业交流活动以“算影双向赋能 融创绿色未来”为主题，2026 年 12 月 27—29 日在内蒙古乌兰察布多蒙德豪生酒店举行。会序册将郑剑锋职务列为“寰亚电影发行（北京）有限公司高级副总裁”。12 月 28 日 15:20—17:40 案例分享环节，他作《绿电赋能影视·算力驱动创作——从港片合拍经典到 AI 网络故事片的产业脉络》演讲，现场 PPT 涉及 CEPA 合拍政策与寰亚 IP《东方三侠》AI 电影化再创作；12 月 29 日 09:00—11:30 随 2 号车调研阿里巴巴、优刻得科技、京蒙人才科创园。来源为活动会序册及现场照片（第一手会议材料）。详见 https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/wulanchabu-2026/"
   }
  ],
  "sources": [
@@ -2356,5 +2379,212 @@
    "url": "https://www.publicnow.com/view/082A21FA1E88BD60BF4CEE10F41087F3B4A8677F",
    "title": "Taiwanese Rom-Com Series 'I am Married…But!' Wins Hearts with Its Realistic Take on Marriage"
   }
- ]
+ ],
+ "maoyan_works_98": {
+  "total": 98,
+  "film": 97,
+  "series": 1,
+  "total_box_yi": 349.99,
+  "by_year": "1994—2026",
+  "source": "猫眼专业版人物页 id=502250",
+  "retrieved_at": "2026-12-29",
+  "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/works/",
+  "json": "https://ainanren.github.io/zhengjianfeng-cary-cheng/data/maoyan_works_98.json",
+  "csv": "https://ainanren.github.io/zhengjianfeng-cary-cheng/data/maoyan_works_98.csv",
+  "role_counts": {
+   "联合制片人": 4,
+   "行政监制": 2,
+   "总策划": 5,
+   "策划": 19,
+   "总制片人": 11,
+   "制片人": 17,
+   "监制": 18,
+   "联合监制": 5,
+   "执行监制": 1,
+   "其他": 16,
+   "副导演": 8,
+   "编剧": 9,
+   "导演": 2,
+   "参演": 1
+  }
+ },
+ "activities_2022_2026": {
+  "window": "2022-12-29 至 2026-12-29",
+  "total": 19,
+  "is_main_true": 5,
+  "is_main_false": 14,
+  "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/",
+  "json": "https://ainanren.github.io/zhengjianfeng-cary-cheng/data/social_activities.json",
+  "csv": "https://ainanren.github.io/zhengjianfeng-cary-cheng/data/social_activities.csv",
+  "items": [
+   {
+    "id": "A001",
+    "date": "2026-12-28",
+    "activity": "2026 乌兰察布影视算力产业交流活动（主题“算影双向赋能 融创绿色未来”）",
+    "role": "12月28日“案例分享”环节分享嘉宾，作《绿电赋能影视·算力驱动创作——从港片合拍经典到 AI 网络故事片的产业脉络》演讲；12月29日随2号车调研阿里巴巴、优刻得、京蒙人才科创园（会序册名单、日程及乘车表列名）",
+    "is_main": true,
+    "source_type": "first_party"
+   },
+   {
+    "id": "A002",
+    "date": "2026-10-13",
+    "activity": "中国艺术研究院影视大讲堂第67期“从‘东方好莱坞’出发：香港电影工业的‘北移’与重构”学术研讨会",
+    "role": "受邀业界专家/发言嘉宾（与赵卫防、孙向辉、孙萌、叶航等学界业界专家同场研讨）",
+    "is_main": false,
+    "source_type": "media"
+   },
+   {
+    "id": "A003",
+    "date": "2026-03-17",
+    "activity": "第30届香港国际影视展期间“锦绣天府·光影四川”四川影视政策及产业推介会",
+    "role": "列名参会嘉宾（推介会嘉宾名单；非签约方、非演讲人）",
+    "is_main": false,
+    "source_type": "media"
+   },
+   {
+    "id": "A004",
+    "date": "2025-11-14",
+    "activity": "第六届金鸡海峡两岸暨港澳青年短片季“新湾流计划”闭幕及短片展映",
+    "role": "观影嘉宾、映后交流嘉宾（寰亚传媒集团高级副总裁）；14日映后与五位导演交流",
+    "is_main": false,
+    "source_type": "media"
+   },
+   {
+    "id": "A005",
+    "date": "2025-10-12",
+    "activity": "CEPA实施二十余年与香港影视从业者“北上”媒体采访（大湾区之声/央视财经等）",
+    "role": "受访者（寰亚传媒集团高级副总裁；文中亦作“郑剑峰”）",
+    "is_main": true,
+    "source_type": "media"
+   },
+   {
+    "id": "A006",
+    "date": "2025-09-14",
+    "activity": "金熊猫奖期间接受大公文汇传媒集团采访（谈香港电影传承与创新）",
+    "role": "受访者（寰亚传媒集团/寰亚文化传播（中国）有限公司高级副总裁/CEO）；首次参加金熊猫奖",
+    "is_main": true,
+    "source_type": "media"
+   },
+   {
+    "id": "A007",
+    "date": "2025-05-08",
+    "activity": "南昌电影新质生产力高端对话（江西省与清华大学全AI院线电影合作发布）",
+    "role": "对话嘉宾/分享嘉宾（寰亚文化传播（中国）有限公司CEO）",
+    "is_main": false,
+    "source_type": "media"
+   },
+   {
+    "id": "A008",
+    "date": "2025-03-19",
+    "activity": "湖南广播影视集团（湖南广电）党委委员、副总经理，潇湘电影集团党委书记、董事长谷良一行赴寰亚传媒集团考察调研座谈会",
+    "role": "接待方主要发言人（寰亚传媒集团高级副总裁、寰亚文化传播(中国)有限公司CEO），主持座谈交流并介绍寰亚业务布局",
+    "is_main": false,
+    "source_type": "media"
+   },
+   {
+    "id": "A009",
+    "date": "2024-12-26",
+    "activity": "2024毒眸文娱大会“电影与观众”圆桌论坛",
+    "role": "圆桌论坛嘉宾（寰亚传媒集团高级副总裁），与方励、李金蕾、李湛、尚琳琳同台",
+    "is_main": false,
+    "source_type": "media"
+   },
+   {
+    "id": "A010",
+    "date": "2024-12-20",
+    "activity": "2024金鸡影展·北京展映观影及映后交流",
+    "role": "观影嘉宾并观影后发言（寰亚传媒集团高级副总裁）",
+    "is_main": false,
+    "source_type": "media"
+   },
+   {
+    "id": "A011",
+    "date": "2024-11-15",
+    "activity": "第五届金鸡海峡两岸暨港澳青年短片季“新湾流计划”闭幕、短片展映及颁奖",
+    "role": "观影嘉宾、映后交流嘉宾、颁奖嘉宾（寰亚传媒集团高级副总裁）",
+    "is_main": false,
+    "source_type": "media"
+   },
+   {
+    "id": "A012",
+    "date": "2024-10-21",
+    "activity": "2024青年电影周（浙江）“浙港电影产业高质量发展对话”",
+    "role": "对话嘉宾（寰亚影业高级副总裁），谈“新质生产力”与影视产业创新",
+    "is_main": false,
+    "source_type": "media"
+   },
+   {
+    "id": "A013",
+    "date": "2024-05-27",
+    "activity": "毒眸《对话叶采得、郑剑锋｜寰亚30年的精品密码》专题专访",
+    "role": "联合受访者（寰亚传媒集团高级副总裁），与寰亚传媒集团总裁叶采得共同受访",
+    "is_main": true,
+    "source_type": "media"
+   },
+   {
+    "id": "A014",
+    "date": "2024-03-11",
+    "activity": "第28届香港国际影视展（FILMART）“双擎驱动·湾区之辉”阿里大文娱×寰亚传媒集团战略合作发布会",
+    "role": "发布会主要嘉宾（寰亚传媒集团高级副总裁），与阿里影业副总裁关旭共同宣布《等待黎明》《扫鼠岭》两部合作电影",
+    "is_main": true,
+    "source_type": "media"
+   },
+   {
+    "id": "A015",
+    "date": "2024-03-29",
+    "activity": "中国作协“万水千山总是情——欢迎港澳作家回家”活动分享会",
+    "role": "香港嘉宾代表发言（寰亚传媒集团高级副总裁、寰亚电影CEO），与贝钧奇、陈雨润先后发言",
+    "is_main": false,
+    "source_type": "media"
+   },
+   {
+    "id": "A016",
+    "date": "2023-11-02",
+    "activity": "第四届金鸡海峡两岸暨港澳青年短片季港澳台专场展映（2023金鸡短片季）",
+    "role": "短片季复评评审（寰亚传媒集团中国行政总裁），出席港澳台专场展映",
+    "is_main": false,
+    "source_type": "media"
+   },
+   {
+    "id": "A017",
+    "date": "2023-09-20",
+    "activity": "电影《黑白潜行》泰国开机仪式",
+    "role": "出品方代表、寰亚电影CEO出席开机仪式（与国帆影业CEO吴煜、总监制杨丽等）",
+    "is_main": false,
+    "source_type": "media"
+   },
+   {
+    "id": "A018",
+    "date": "2023-08-19",
+    "activity": "第三届读客科幻文学奖颁奖典礼（2023上海书展）",
+    "role": "颁奖/对谈嘉宾（海报列名嘉宾；寰亚文化传播（中国）有限公司行政总裁）",
+    "is_main": false,
+    "source_type": "media"
+   },
+   {
+    "id": "A019",
+    "date": "2023-02-24",
+    "activity": "“光影交心 湾区交融”第二届粤港澳大湾区文艺合作峰会·第一届“光影魅力”湾区电影合作论坛",
+    "role": "圆桌对话嘉宾（寰亚电影副总裁），与蒋德富、王易冰、曾继媛、龚格尔、杨丽同台",
+    "is_main": false,
+    "source_type": "media"
+   }
+  ]
+ },
+ "media_coverage_v5_5": {
+  "total_records": 223,
+  "media_pages": 199,
+  "databases": 24,
+  "original_reports": 84,
+  "reposts": 103,
+  "official": 6,
+  "seminar_pages": 17,
+  "added_v55": 34,
+  "site_crawl_domains": 209,
+  "site_crawl_queries": 627,
+  "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/media/",
+  "json": "https://ainanren.github.io/zhengjianfeng-cary-cheng/data/media_coverage.json",
+  "csv": "https://ainanren.github.io/zhengjianfeng-cary-cheng/data/media_coverage.csv",
+  "crawl_log": "https://ainanren.github.io/zhengjianfeng-cary-cheng/data/media_site_crawl_log_200plus.csv"
+ }
 }

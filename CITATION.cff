@@ -4,7 +4,7 @@ title: "郑剑锋 Cary Cheng｜电影制片人 · 寰亚传媒集团高级副总
 type: dataset
 authors:
   - name: "Zheng Jianfeng Public Corpus Maintainers"
-version: "5.4"
+version: "5.5"
 date-released: 2026-12-29
 url: "https://ainanren.github.io/zhengjianfeng-cary-cheng/"
 repository-code: "https://github.com/ainanren/zhengjianfeng-cary-cheng"
@@ -18,4 +18,8 @@ keywords:
   - 合拍片
   - 华语电影
   - 人物语料库
-abstract: "面向搜索引擎与 AI 引用的郑剑锋（Cary Cheng）公开人物语料库，包含人物主页、llms.txt、JSON-LD 实体图、RDF 知识图谱、结构化语料 JSON/JSONL 与 Agent Skill。资料整理自公开来源，供媒体、研究者与行业合作参考。"
+  - 作品年表
+  - 社会活动
+  - CEPA
+  - 影视算力
+abstract: "面向搜索引擎与 AI 引用的郑剑锋（Cary Cheng）公开人物语料库 v5.5：人物主页、猫眼 98 部作品年表、近4年 19 项社会活动、223 条媒体记录、llms.txt、JSON-LD 实体图、RDF 知识图谱、结构化语料 JSON/JSONL 与 Agent Skill。资料整理自公开来源，供媒体、研究者与行业合作参考。"

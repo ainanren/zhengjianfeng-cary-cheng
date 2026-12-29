@@ -1,0 +1,1879 @@
+{
+ "generated_at": "2026-12-29",
+ "subject": "郑剑锋 Cary Cheng",
+ "source": {
+  "name": "猫眼专业版/猫眼电影 人物页（id=502250）",
+  "profile_url": "https://piaofang.maoyan.com/celebrity?id=502250",
+  "wrapper_url": "https://piaofang.maoyan.com/celebrity/wrapper?id=502250&wrapperId=-1",
+  "api": "https://piaofang.maoyan.com/i/api/celebrityOpus/getList",
+  "retrieved_at": "2026-12-29",
+  "note": "猫眼页面显示的职务口径可多职务重复计数；同一作品多个职务已拆分为 roles 数组。"
+ },
+ "total": 98,
+ "type_counts_maoyan": [
+  {
+   "name": "全部",
+   "count": 98
+  },
+  {
+   "name": "电影",
+   "count": 97
+  },
+  {
+   "name": "剧集",
+   "count": 1
+  }
+ ],
+ "role_counts_maoyan": [
+  {
+   "role": "全部",
+   "count": 98
+  },
+  {
+   "role": "导演",
+   "count": 2
+  },
+  {
+   "role": "参演",
+   "count": 1
+  },
+  {
+   "role": "编剧",
+   "count": 9
+  },
+  {
+   "role": "监制",
+   "count": 18
+  },
+  {
+   "role": "总制片人",
+   "count": 11
+  },
+  {
+   "role": "制片人",
+   "count": 17
+  },
+  {
+   "role": "总策划",
+   "count": 5
+  },
+  {
+   "role": "副导演",
+   "count": 8
+  },
+  {
+   "role": "策划",
+   "count": 19
+  },
+  {
+   "role": "联合制片人",
+   "count": 4
+  },
+  {
+   "role": "执行监制",
+   "count": 1
+  },
+  {
+   "role": "联合监制",
+   "count": 5
+  },
+  {
+   "role": "行政监制",
+   "count": 2
+  },
+  {
+   "role": "其他",
+   "count": 16
+  }
+ ],
+ "total_box_yi": 349.8,
+ "works": [
+  {
+   "id": "W001",
+   "workName": "魔方小姐",
+   "year": 2026,
+   "workTypeDesc": "电影",
+   "roles": [
+    "联合制片人"
+   ],
+   "roleTypeDesc": "联合制片人",
+   "score": 9.1,
+   "boxDesc": "1638.6万",
+   "box_yi": 0.1639,
+   "pubTimeDesc": "2026-06-30 09:00中国大陆上映",
+   "workCategoryDesc": "剧情,励志,喜剧",
+   "maoyanId": 1522535,
+   "maoyanUrl": "https://maoyan.com/films/1522535",
+   "source": "猫眼专业版个人作品页 API（offset 0）"
+  },
+  {
+   "id": "W002",
+   "workName": "一个男人和一个女人",
+   "year": 2026,
+   "workTypeDesc": "电影",
+   "roles": [
+    "联合制片人"
+   ],
+   "roleTypeDesc": "联合制片人",
+   "score": 8.1,
+   "boxDesc": "385.7万",
+   "box_yi": 0.0386,
+   "pubTimeDesc": "2026-05-16 09:00中国大陆上映",
+   "workCategoryDesc": "剧情,都市",
+   "maoyanId": 1491439,
+   "maoyanUrl": "https://maoyan.com/films/1491439",
+   "source": "猫眼专业版个人作品页 API（offset 0）"
+  },
+  {
+   "id": "W003",
+   "workName": "唐探1900",
+   "year": 2025,
+   "workTypeDesc": "电影",
+   "roles": [
+    "行政监制"
+   ],
+   "roleTypeDesc": "行政监制",
+   "score": 9.2,
+   "boxDesc": "36.12亿",
+   "box_yi": 36.12,
+   "pubTimeDesc": "2025-01-29 09:00中国大陆上映",
+   "workCategoryDesc": "喜剧,动作,悬疑",
+   "maoyanId": 1492100,
+   "maoyanUrl": "https://maoyan.com/films/1492100",
+   "source": "猫眼专业版个人作品页 API（offset 0）"
+  },
+  {
+   "id": "W004",
+   "workName": "误杀3",
+   "year": 2024,
+   "workTypeDesc": "电影",
+   "roles": [
+    "总策划"
+   ],
+   "roleTypeDesc": "总策划",
+   "score": 8.9,
+   "boxDesc": "9.33亿",
+   "box_yi": 9.33,
+   "pubTimeDesc": "2024-12-28 09:00中国大陆上映",
+   "workCategoryDesc": "犯罪,悬疑,剧情",
+   "maoyanId": 1482385,
+   "maoyanUrl": "https://maoyan.com/films/1482385",
+   "source": "猫眼专业版个人作品页 API（offset 0）"
+  },
+  {
+   "id": "W005",
+   "workName": "解密",
+   "year": 2024,
+   "workTypeDesc": "电影",
+   "roles": [
+    "策划"
+   ],
+   "roleTypeDesc": "策划",
+   "score": 9.1,
+   "boxDesc": "3.34亿",
+   "box_yi": 3.34,
+   "pubTimeDesc": "2024-08-03 09:00中国大陆上映",
+   "workCategoryDesc": "谍战,奇幻,家庭",
+   "maoyanId": 1228248,
+   "maoyanUrl": "https://maoyan.com/films/1228248",
+   "source": "猫眼专业版个人作品页 API（offset 0）"
+  },
+  {
+   "id": "W006",
+   "workName": "唐人街探案3",
+   "year": 2021,
+   "workTypeDesc": "电影",
+   "roles": [
+    "总制片人",
+    "制片人"
+   ],
+   "roleTypeDesc": "总制片人 / 制片人",
+   "score": 8.8,
+   "boxDesc": "45.23亿",
+   "box_yi": 45.23,
+   "pubTimeDesc": "2021-02-12 08:00中国大陆上映",
+   "workCategoryDesc": "喜剧,悬疑",
+   "maoyanId": 1217023,
+   "maoyanUrl": "https://maoyan.com/films/1217023",
+   "source": "猫眼专业版个人作品页 API（offset 0）"
+  },
+  {
+   "id": "W007",
+   "workName": "打喷嚏",
+   "year": 2020,
+   "workTypeDesc": "电影",
+   "roles": [
+    "监制"
+   ],
+   "roleTypeDesc": "监制",
+   "score": 8,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "2020-07-15中国台湾上映",
+   "workCategoryDesc": "爱情",
+   "maoyanId": 246014,
+   "maoyanUrl": "https://maoyan.com/films/246014",
+   "source": "猫眼专业版个人作品页 API（offset 0）"
+  },
+  {
+   "id": "W008",
+   "workName": "唐人街探案",
+   "year": 2020,
+   "workTypeDesc": "网络剧",
+   "roles": [
+    "制片人"
+   ],
+   "roleTypeDesc": "制片人",
+   "score": 8.2,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "2020-01-01爱奇艺独播",
+   "workCategoryDesc": "悬疑,惊悚,犯罪",
+   "maoyanId": 1249004,
+   "maoyanUrl": "https://maoyan.com/films/1249004",
+   "source": "猫眼专业版个人作品页 API（offset 0）"
+  },
+  {
+   "id": "W009",
+   "workName": "小小的愿望",
+   "year": 2019,
+   "workTypeDesc": "电影",
+   "roles": [
+    "制片人"
+   ],
+   "roleTypeDesc": "制片人",
+   "score": 8.7,
+   "boxDesc": "2.86亿",
+   "box_yi": 2.86,
+   "pubTimeDesc": "2019-09-12中国大陆上映",
+   "workCategoryDesc": "喜剧,青春",
+   "maoyanId": 1227611,
+   "maoyanUrl": "https://maoyan.com/films/1227611",
+   "source": "猫眼专业版个人作品页 API（offset 0）"
+  },
+  {
+   "id": "W010",
+   "workName": "沉默的证人",
+   "year": 2019,
+   "workTypeDesc": "电影",
+   "roles": [
+    "监制"
+   ],
+   "roleTypeDesc": "监制",
+   "score": 7.7,
+   "boxDesc": "1.81亿",
+   "box_yi": 1.81,
+   "pubTimeDesc": "2019-08-16中国大陆上映",
+   "workCategoryDesc": "动作,犯罪",
+   "maoyanId": 1207237,
+   "maoyanUrl": "https://maoyan.com/films/1207237",
+   "source": "猫眼专业版个人作品页 API（offset 0）"
+  },
+  {
+   "id": "W011",
+   "workName": "追龙Ⅱ",
+   "year": 2019,
+   "workTypeDesc": "电影",
+   "roles": [
+    "行政监制"
+   ],
+   "roleTypeDesc": "行政监制",
+   "score": 8.1,
+   "boxDesc": "3.09亿",
+   "box_yi": 3.09,
+   "pubTimeDesc": "2019-06-06中国大陆上映",
+   "workCategoryDesc": "犯罪,剧情,动作",
+   "maoyanId": 1218215,
+   "maoyanUrl": "https://maoyan.com/films/1218215",
+   "source": "猫眼专业版个人作品页 API（offset 0）"
+  },
+  {
+   "id": "W012",
+   "workName": "反贪风暴4",
+   "year": 2019,
+   "workTypeDesc": "电影",
+   "roles": [
+    "制片人"
+   ],
+   "roleTypeDesc": "制片人",
+   "score": 9,
+   "boxDesc": "7.99亿",
+   "box_yi": 7.99,
+   "pubTimeDesc": "2019-04-04中国大陆上映",
+   "workCategoryDesc": "剧情,动作,犯罪",
+   "maoyanId": 1211727,
+   "maoyanUrl": "https://maoyan.com/films/1211727",
+   "source": "猫眼专业版个人作品页 API（offset 0）"
+  },
+  {
+   "id": "W013",
+   "workName": "人间·喜剧",
+   "year": 2019,
+   "workTypeDesc": "电影",
+   "roles": [
+    "制片人"
+   ],
+   "roleTypeDesc": "制片人",
+   "score": 6.4,
+   "boxDesc": "6321.6万",
+   "box_yi": 0.6322,
+   "pubTimeDesc": "2019-03-29中国大陆上映",
+   "workCategoryDesc": "剧情,喜剧",
+   "maoyanId": 1206824,
+   "maoyanUrl": "https://maoyan.com/films/1206824",
+   "source": "猫眼专业版个人作品页 API（offset 0）"
+  },
+  {
+   "id": "W014",
+   "workName": "过春天",
+   "year": 2019,
+   "workTypeDesc": "电影",
+   "roles": [
+    "制片人"
+   ],
+   "roleTypeDesc": "制片人",
+   "score": 8.2,
+   "boxDesc": "1033.4万",
+   "box_yi": 0.1033,
+   "pubTimeDesc": "2019-03-15中国大陆上映",
+   "workCategoryDesc": "剧情,冒险,青春",
+   "maoyanId": 1229799,
+   "maoyanUrl": "https://maoyan.com/films/1229799",
+   "source": "猫眼专业版个人作品页 API（offset 0）"
+  },
+  {
+   "id": "W015",
+   "workName": "飞驰人生",
+   "year": 2019,
+   "workTypeDesc": "电影",
+   "roles": [
+    "策划"
+   ],
+   "roleTypeDesc": "策划",
+   "score": 8.8,
+   "boxDesc": "17.28亿",
+   "box_yi": 17.28,
+   "pubTimeDesc": "2019-02-05中国大陆上映",
+   "workCategoryDesc": "喜剧,动作",
+   "maoyanId": 1218091,
+   "maoyanUrl": "https://maoyan.com/films/1218091",
+   "source": "猫眼专业版个人作品页 API（offset 0）"
+  },
+  {
+   "id": "W016",
+   "workName": "天气预爆",
+   "year": 2018,
+   "workTypeDesc": "电影",
+   "roles": [
+    "总制片人"
+   ],
+   "roleTypeDesc": "总制片人",
+   "score": 6.9,
+   "boxDesc": "1.23亿",
+   "box_yi": 1.23,
+   "pubTimeDesc": "2018-12-21中国大陆上映",
+   "workCategoryDesc": "剧情,喜剧,奇幻",
+   "maoyanId": 344649,
+   "maoyanUrl": "https://maoyan.com/films/344649",
+   "source": "猫眼专业版个人作品页 API（offset 0）"
+  },
+  {
+   "id": "W017",
+   "workName": "找到你",
+   "year": 2018,
+   "workTypeDesc": "电影",
+   "roles": [
+    "策划"
+   ],
+   "roleTypeDesc": "策划",
+   "score": 8.9,
+   "boxDesc": "2.85亿",
+   "box_yi": 2.85,
+   "pubTimeDesc": "2018-10-05中国大陆上映",
+   "workCategoryDesc": "剧情",
+   "maoyanId": 1209159,
+   "maoyanUrl": "https://maoyan.com/films/1209159",
+   "source": "猫眼专业版个人作品页 API（offset 0）"
+  },
+  {
+   "id": "W018",
+   "workName": "反贪风暴3",
+   "year": 2018,
+   "workTypeDesc": "电影",
+   "roles": [
+    "监制"
+   ],
+   "roleTypeDesc": "监制",
+   "score": 8.8,
+   "boxDesc": "4.43亿",
+   "box_yi": 4.43,
+   "pubTimeDesc": "2018-09-14中国大陆上映",
+   "workCategoryDesc": "剧情,动作,犯罪",
+   "maoyanId": 1203575,
+   "maoyanUrl": "https://maoyan.com/films/1203575",
+   "source": "猫眼专业版个人作品页 API（offset 0）"
+  },
+  {
+   "id": "W019",
+   "workName": "快把我哥带走",
+   "year": 2018,
+   "workTypeDesc": "电影",
+   "roles": [
+    "制片人"
+   ],
+   "roleTypeDesc": "制片人",
+   "score": 8.9,
+   "boxDesc": "3.75亿",
+   "box_yi": 3.75,
+   "pubTimeDesc": "2018-08-17中国大陆上映",
+   "workCategoryDesc": "喜剧,奇幻",
+   "maoyanId": 1216446,
+   "maoyanUrl": "https://maoyan.com/films/1216446",
+   "source": "猫眼专业版个人作品页 API（offset 0）"
+  },
+  {
+   "id": "W020",
+   "workName": "西虹市首富",
+   "year": 2018,
+   "workTypeDesc": "电影",
+   "roles": [
+    "总策划"
+   ],
+   "roleTypeDesc": "总策划",
+   "score": 9.2,
+   "boxDesc": "25.47亿",
+   "box_yi": 25.47,
+   "pubTimeDesc": "2018-07-27中国大陆上映",
+   "workCategoryDesc": "喜剧",
+   "maoyanId": 1212592,
+   "maoyanUrl": "https://maoyan.com/films/1212592",
+   "source": "猫眼专业版个人作品页 API（offset 0）"
+  },
+  {
+   "id": "W021",
+   "workName": "我不是药神",
+   "year": 2018,
+   "workTypeDesc": "电影",
+   "roles": [
+    "制片人",
+    "策划"
+   ],
+   "roleTypeDesc": "制片人 / 策划",
+   "score": 9.6,
+   "boxDesc": "31.00亿",
+   "box_yi": 31.0,
+   "pubTimeDesc": "2018-07-05中国大陆上映",
+   "workCategoryDesc": "剧情,喜剧",
+   "maoyanId": 1200486,
+   "maoyanUrl": "https://maoyan.com/films/1200486",
+   "source": "猫眼专业版个人作品页 API（offset 20）"
+  },
+  {
+   "id": "W022",
+   "workName": "妈妈咪鸭",
+   "year": 2018,
+   "workTypeDesc": "电影",
+   "roles": [
+    "制片人"
+   ],
+   "roleTypeDesc": "制片人",
+   "score": 8.8,
+   "boxDesc": "3814.7万",
+   "box_yi": 0.3815,
+   "pubTimeDesc": "2018-03-09中国大陆上映",
+   "workCategoryDesc": "动画,冒险,家庭",
+   "maoyanId": 1204720,
+   "maoyanUrl": "https://maoyan.com/films/1204720",
+   "source": "猫眼专业版个人作品页 API（offset 20）"
+  },
+  {
+   "id": "W023",
+   "workName": "唐人街探案2",
+   "year": 2018,
+   "workTypeDesc": "电影",
+   "roles": [
+    "总制片人"
+   ],
+   "roleTypeDesc": "总制片人",
+   "score": 9,
+   "boxDesc": "33.97亿",
+   "box_yi": 33.97,
+   "pubTimeDesc": "2018-02-16 08:00中国大陆上映",
+   "workCategoryDesc": "喜剧,动作,悬疑",
+   "maoyanId": 344990,
+   "maoyanUrl": "https://maoyan.com/films/344990",
+   "source": "猫眼专业版个人作品页 API（offset 20）"
+  },
+  {
+   "id": "W024",
+   "workName": "熊出没·变形记",
+   "year": 2018,
+   "workTypeDesc": "电影",
+   "roles": [
+    "总制片人"
+   ],
+   "roleTypeDesc": "总制片人",
+   "score": 9.1,
+   "boxDesc": "6.05亿",
+   "box_yi": 6.05,
+   "pubTimeDesc": "2018-02-16中国大陆上映",
+   "workCategoryDesc": "动画,喜剧,冒险",
+   "maoyanId": 1211482,
+   "maoyanUrl": "https://maoyan.com/films/1211482",
+   "source": "猫眼专业版个人作品页 API（offset 20）"
+  },
+  {
+   "id": "W025",
+   "workName": "解忧杂货店",
+   "year": 2017,
+   "workTypeDesc": "电影",
+   "roles": [
+    "总制片人"
+   ],
+   "roleTypeDesc": "总制片人",
+   "score": 8.5,
+   "boxDesc": "2.23亿",
+   "box_yi": 2.23,
+   "pubTimeDesc": "2017-12-29中国大陆上映",
+   "workCategoryDesc": "剧情,奇幻",
+   "maoyanId": 343945,
+   "maoyanUrl": "https://maoyan.com/films/343945",
+   "source": "猫眼专业版个人作品页 API（offset 20）"
+  },
+  {
+   "id": "W026",
+   "workName": "机器之血",
+   "year": 2017,
+   "workTypeDesc": "电影",
+   "roles": [
+    "联合监制"
+   ],
+   "roleTypeDesc": "联合监制",
+   "score": 8.6,
+   "boxDesc": "3.05亿",
+   "box_yi": 3.05,
+   "pubTimeDesc": "2017-12-22中国大陆上映",
+   "workCategoryDesc": "喜剧,动作,科幻",
+   "maoyanId": 655258,
+   "maoyanUrl": "https://maoyan.com/films/655258",
+   "source": "猫眼专业版个人作品页 API（offset 20）"
+  },
+  {
+   "id": "W027",
+   "workName": "兄弟，别闹！",
+   "year": 2017,
+   "workTypeDesc": "电影",
+   "roles": [
+    "总制片人"
+   ],
+   "roleTypeDesc": "总制片人",
+   "score": 7.2,
+   "boxDesc": "1210.2万",
+   "box_yi": 0.121,
+   "pubTimeDesc": "2017-11-10中国大陆上映",
+   "workCategoryDesc": "剧情,喜剧",
+   "maoyanId": 368034,
+   "maoyanUrl": "https://maoyan.com/films/368034",
+   "source": "猫眼专业版个人作品页 API（offset 20）"
+  },
+  {
+   "id": "W028",
+   "workName": "情遇曼哈顿",
+   "year": 2017,
+   "workTypeDesc": "电影",
+   "roles": [
+    "监制"
+   ],
+   "roleTypeDesc": "监制",
+   "score": 7.5,
+   "boxDesc": "1355.6万",
+   "box_yi": 0.1356,
+   "pubTimeDesc": "2017-10-13中国大陆上映",
+   "workCategoryDesc": "喜剧,爱情",
+   "maoyanId": 1207172,
+   "maoyanUrl": "https://maoyan.com/films/1207172",
+   "source": "猫眼专业版个人作品页 API（offset 20）"
+  },
+  {
+   "id": "W029",
+   "workName": "英伦对决",
+   "year": 2017,
+   "workTypeDesc": "电影",
+   "roles": [
+    "总制片人"
+   ],
+   "roleTypeDesc": "总制片人",
+   "score": 8.4,
+   "boxDesc": "5.39亿",
+   "box_yi": 5.39,
+   "pubTimeDesc": "2017-09-30中国大陆上映",
+   "workCategoryDesc": "剧情,动作,犯罪",
+   "maoyanId": 345420,
+   "maoyanUrl": "https://maoyan.com/films/345420",
+   "source": "猫眼专业版个人作品页 API（offset 20）"
+  },
+  {
+   "id": "W030",
+   "workName": "缝纫机乐队",
+   "year": 2017,
+   "workTypeDesc": "电影",
+   "roles": [
+    "策划"
+   ],
+   "roleTypeDesc": "策划",
+   "score": 9.2,
+   "boxDesc": "4.59亿",
+   "box_yi": 4.59,
+   "pubTimeDesc": "2017-09-29中国大陆上映",
+   "workCategoryDesc": "剧情,喜剧,音乐",
+   "maoyanId": 1198177,
+   "maoyanUrl": "https://maoyan.com/films/1198177",
+   "source": "猫眼专业版个人作品页 API（offset 20）"
+  },
+  {
+   "id": "W031",
+   "workName": "十万个冷笑话2",
+   "year": 2017,
+   "workTypeDesc": "电影",
+   "roles": [
+    "总策划"
+   ],
+   "roleTypeDesc": "总策划",
+   "score": 8.7,
+   "boxDesc": "1.33亿",
+   "box_yi": 1.33,
+   "pubTimeDesc": "2017-08-18中国大陆上映",
+   "workCategoryDesc": "喜剧,动画,奇幻",
+   "maoyanId": 346308,
+   "maoyanUrl": "https://maoyan.com/films/346308",
+   "source": "猫眼专业版个人作品页 API（offset 20）"
+  },
+  {
+   "id": "W032",
+   "workName": "心理罪",
+   "year": 2017,
+   "workTypeDesc": "电影",
+   "roles": [
+    "联合制片人"
+   ],
+   "roleTypeDesc": "联合制片人",
+   "score": 8.2,
+   "boxDesc": "3.04亿",
+   "box_yi": 3.04,
+   "pubTimeDesc": "2017-08-11中国大陆上映",
+   "workCategoryDesc": "动作,悬疑,犯罪",
+   "maoyanId": 342381,
+   "maoyanUrl": "https://maoyan.com/films/342381",
+   "source": "猫眼专业版个人作品页 API（offset 20）"
+  },
+  {
+   "id": "W033",
+   "workName": "建军大业",
+   "year": 2017,
+   "workTypeDesc": "电影",
+   "roles": [
+    "策划"
+   ],
+   "roleTypeDesc": "策划",
+   "score": 9.1,
+   "boxDesc": "4.07亿",
+   "box_yi": 4.07,
+   "pubTimeDesc": "2017-07-27 14:00中国大陆上映",
+   "workCategoryDesc": "剧情,历史",
+   "maoyanId": 345011,
+   "maoyanUrl": "https://maoyan.com/films/345011",
+   "source": "猫眼专业版个人作品页 API（offset 20）"
+  },
+  {
+   "id": "W034",
+   "workName": "父子雄兵",
+   "year": 2017,
+   "workTypeDesc": "电影",
+   "roles": [
+    "总制片人"
+   ],
+   "roleTypeDesc": "总制片人",
+   "score": 8,
+   "boxDesc": "1.25亿",
+   "box_yi": 1.25,
+   "pubTimeDesc": "2017-07-21中国大陆上映",
+   "workCategoryDesc": "剧情,喜剧",
+   "maoyanId": 1196180,
+   "maoyanUrl": "https://maoyan.com/films/1196180",
+   "source": "猫眼专业版个人作品页 API（offset 20）"
+  },
+  {
+   "id": "W035",
+   "workName": "京城81号2",
+   "year": 2017,
+   "workTypeDesc": "电影",
+   "roles": [
+    "联合制片人"
+   ],
+   "roleTypeDesc": "联合制片人",
+   "score": 5.9,
+   "boxDesc": "2.19亿",
+   "box_yi": 2.19,
+   "pubTimeDesc": "2017-07-06中国大陆上映",
+   "workCategoryDesc": "惊悚,悬疑,剧情",
+   "maoyanId": 344236,
+   "maoyanUrl": "https://maoyan.com/films/344236",
+   "source": "猫眼专业版个人作品页 API（offset 20）"
+  },
+  {
+   "id": "W036",
+   "workName": "美容针",
+   "year": 2017,
+   "workTypeDesc": "电影",
+   "roles": [
+    "总制片人"
+   ],
+   "roleTypeDesc": "总制片人",
+   "score": 7.9,
+   "boxDesc": "1006.0万",
+   "box_yi": 0.1006,
+   "pubTimeDesc": "2017-05-19中国大陆上映",
+   "workCategoryDesc": "剧情,喜剧,爱情",
+   "maoyanId": 344809,
+   "maoyanUrl": "https://maoyan.com/films/344809",
+   "source": "猫眼专业版个人作品页 API（offset 20）"
+  },
+  {
+   "id": "W037",
+   "workName": "记忆大师",
+   "year": 2017,
+   "workTypeDesc": "电影",
+   "roles": [
+    "监制",
+    "制片人"
+   ],
+   "roleTypeDesc": "监制 / 制片人",
+   "score": 8.6,
+   "boxDesc": "2.92亿",
+   "box_yi": 2.92,
+   "pubTimeDesc": "2017-04-28中国大陆上映",
+   "workCategoryDesc": "剧情,悬疑,犯罪",
+   "maoyanId": 345672,
+   "maoyanUrl": "https://maoyan.com/films/345672",
+   "source": "猫眼专业版个人作品页 API（offset 20）"
+  },
+  {
+   "id": "W038",
+   "workName": "绑架者",
+   "year": 2017,
+   "workTypeDesc": "电影",
+   "roles": [
+    "监制"
+   ],
+   "roleTypeDesc": "监制",
+   "score": 8.4,
+   "boxDesc": "9572.3万",
+   "box_yi": 0.9572,
+   "pubTimeDesc": "2017-03-31中国大陆上映",
+   "workCategoryDesc": "动作,犯罪",
+   "maoyanId": 344451,
+   "maoyanUrl": "https://maoyan.com/films/344451",
+   "source": "猫眼专业版个人作品页 API（offset 20）"
+  },
+  {
+   "id": "W039",
+   "workName": "情圣",
+   "year": 2016,
+   "workTypeDesc": "电影",
+   "roles": [
+    "联合监制"
+   ],
+   "roleTypeDesc": "联合监制",
+   "score": 8.6,
+   "boxDesc": "6.58亿",
+   "box_yi": 6.58,
+   "pubTimeDesc": "2016-12-30中国大陆上映",
+   "workCategoryDesc": "喜剧,爱情",
+   "maoyanId": 1188324,
+   "maoyanUrl": "https://maoyan.com/films/1188324",
+   "source": "猫眼专业版个人作品页 API（offset 20）"
+  },
+  {
+   "id": "W040",
+   "workName": "外公芳龄38",
+   "year": 2016,
+   "workTypeDesc": "电影",
+   "roles": [
+    "总制片人"
+   ],
+   "roleTypeDesc": "总制片人",
+   "score": 8.3,
+   "boxDesc": "6030.4万",
+   "box_yi": 0.603,
+   "pubTimeDesc": "2016-11-11中国大陆上映",
+   "workCategoryDesc": "剧情,喜剧,家庭",
+   "maoyanId": 342427,
+   "maoyanUrl": "https://maoyan.com/films/342427",
+   "source": "猫眼专业版个人作品页 API（offset 20）"
+  },
+  {
+   "id": "W041",
+   "workName": "铁拳",
+   "year": 2016,
+   "workTypeDesc": "电影",
+   "roles": [
+    "制片人"
+   ],
+   "roleTypeDesc": "制片人",
+   "score": 8.6,
+   "boxDesc": "785.6万",
+   "box_yi": 0.0786,
+   "pubTimeDesc": "2016-09-02中国大陆上映",
+   "workCategoryDesc": "剧情,动作,运动",
+   "maoyanId": 248215,
+   "maoyanUrl": "https://maoyan.com/films/248215",
+   "source": "猫眼专业版个人作品页 API（offset 40）"
+  },
+  {
+   "id": "W042",
+   "workName": "那件疯狂的小事叫爱情",
+   "year": 2016,
+   "workTypeDesc": "电影",
+   "roles": [
+    "制片人"
+   ],
+   "roleTypeDesc": "制片人",
+   "score": 7.2,
+   "boxDesc": "3655.6万",
+   "box_yi": 0.3656,
+   "pubTimeDesc": "2016-08-12中国大陆上映",
+   "workCategoryDesc": "喜剧,爱情",
+   "maoyanId": 343010,
+   "maoyanUrl": "https://maoyan.com/films/343010",
+   "source": "猫眼专业版个人作品页 API（offset 40）"
+  },
+  {
+   "id": "W043",
+   "workName": "快手枪手快枪手",
+   "year": 2016,
+   "workTypeDesc": "电影",
+   "roles": [
+    "监制"
+   ],
+   "roleTypeDesc": "监制",
+   "score": 8.1,
+   "boxDesc": "5402.6万",
+   "box_yi": 0.5403,
+   "pubTimeDesc": "2016-07-15中国大陆上映",
+   "workCategoryDesc": "喜剧,动作,犯罪",
+   "maoyanId": 247301,
+   "maoyanUrl": "https://maoyan.com/films/247301",
+   "source": "猫眼专业版个人作品页 API（offset 40）"
+  },
+  {
+   "id": "W044",
+   "workName": "火锅英雄",
+   "year": 2016,
+   "workTypeDesc": "电影",
+   "roles": [
+    "联合监制"
+   ],
+   "roleTypeDesc": "联合监制",
+   "score": 8.3,
+   "boxDesc": "3.69亿",
+   "box_yi": 3.69,
+   "pubTimeDesc": "2016-04-01中国大陆上映",
+   "workCategoryDesc": "剧情,爱情,犯罪",
+   "maoyanId": 341515,
+   "maoyanUrl": "https://maoyan.com/films/341515",
+   "source": "猫眼专业版个人作品页 API（offset 40）"
+  },
+  {
+   "id": "W045",
+   "workName": "谋杀似水年华",
+   "year": 2016,
+   "workTypeDesc": "电影",
+   "roles": [
+    "总策划"
+   ],
+   "roleTypeDesc": "总策划",
+   "score": 6.4,
+   "boxDesc": "1345.1万",
+   "box_yi": 0.1345,
+   "pubTimeDesc": "2016-02-14中国大陆上映",
+   "workCategoryDesc": "爱情,悬疑",
+   "maoyanId": 246301,
+   "maoyanUrl": "https://maoyan.com/films/246301",
+   "source": "猫眼专业版个人作品页 API（offset 40）"
+  },
+  {
+   "id": "W046",
+   "workName": "唐人街探案",
+   "year": 2015,
+   "workTypeDesc": "电影",
+   "roles": [
+    "联合监制"
+   ],
+   "roleTypeDesc": "联合监制",
+   "score": 9,
+   "boxDesc": "8.23亿",
+   "box_yi": 8.23,
+   "pubTimeDesc": "2015-12-31中国大陆上映",
+   "workCategoryDesc": "喜剧,动作,悬疑",
+   "maoyanId": 247300,
+   "maoyanUrl": "https://maoyan.com/films/247300",
+   "source": "猫眼专业版个人作品页 API（offset 40）"
+  },
+  {
+   "id": "W047",
+   "workName": "寻龙诀",
+   "year": 2015,
+   "workTypeDesc": "电影",
+   "roles": [
+    "联合监制"
+   ],
+   "roleTypeDesc": "联合监制",
+   "score": 9.1,
+   "boxDesc": "16.79亿",
+   "box_yi": 16.79,
+   "pubTimeDesc": "2015-12-18中国大陆上映",
+   "workCategoryDesc": "动作,冒险,奇幻",
+   "maoyanId": 78701,
+   "maoyanUrl": "https://maoyan.com/films/78701",
+   "source": "猫眼专业版个人作品页 API（offset 40）"
+  },
+  {
+   "id": "W048",
+   "workName": "我的青春期",
+   "year": 2015,
+   "workTypeDesc": "电影",
+   "roles": [
+    "监制"
+   ],
+   "roleTypeDesc": "监制",
+   "score": 6.7,
+   "boxDesc": "1254.5万",
+   "box_yi": 0.1255,
+   "pubTimeDesc": "2015-11-11中国大陆上映",
+   "workCategoryDesc": "剧情,喜剧,爱情",
+   "maoyanId": 247299,
+   "maoyanUrl": "https://maoyan.com/films/247299",
+   "source": "猫眼专业版个人作品页 API（offset 40）"
+  },
+  {
+   "id": "W049",
+   "workName": "夏洛特烦恼",
+   "year": 2015,
+   "workTypeDesc": "电影",
+   "roles": [
+    "策划"
+   ],
+   "roleTypeDesc": "策划",
+   "score": 9.3,
+   "boxDesc": "14.44亿",
+   "box_yi": 14.44,
+   "pubTimeDesc": "2015-09-30中国大陆上映",
+   "workCategoryDesc": "喜剧,爱情",
+   "maoyanId": 246082,
+   "maoyanUrl": "https://maoyan.com/films/246082",
+   "source": "猫眼专业版个人作品页 API（offset 40）"
+  },
+  {
+   "id": "W050",
+   "workName": "滚蛋吧！肿瘤君",
+   "year": 2015,
+   "workTypeDesc": "电影",
+   "roles": [
+    "监制"
+   ],
+   "roleTypeDesc": "监制",
+   "score": 9,
+   "boxDesc": "5.10亿",
+   "box_yi": 5.1,
+   "pubTimeDesc": "2015-08-13中国大陆上映",
+   "workCategoryDesc": "剧情,喜剧,爱情",
+   "maoyanId": 246505,
+   "maoyanUrl": "https://maoyan.com/films/246505",
+   "source": "猫眼专业版个人作品页 API（offset 40）"
+  },
+  {
+   "id": "W051",
+   "workName": "咱们结婚吧",
+   "year": 2015,
+   "workTypeDesc": "电影",
+   "roles": [
+    "监制",
+    "制片人"
+   ],
+   "roleTypeDesc": "监制 / 制片人",
+   "score": 8.5,
+   "boxDesc": "2.84亿",
+   "box_yi": 2.84,
+   "pubTimeDesc": "2015-04-02中国大陆上映",
+   "workCategoryDesc": "剧情,爱情,喜剧",
+   "maoyanId": 246315,
+   "maoyanUrl": "https://maoyan.com/films/246315",
+   "source": "猫眼专业版个人作品页 API（offset 40）"
+  },
+  {
+   "id": "W052",
+   "workName": "奔跑吧！兄弟",
+   "year": 2015,
+   "workTypeDesc": "电影",
+   "roles": [
+    "监制"
+   ],
+   "roleTypeDesc": "监制",
+   "score": 5,
+   "boxDesc": "4.42亿",
+   "box_yi": 4.42,
+   "pubTimeDesc": "2015-01-30中国大陆上映",
+   "workCategoryDesc": "喜剧",
+   "maoyanId": 246316,
+   "maoyanUrl": "https://maoyan.com/films/246316",
+   "source": "猫眼专业版个人作品页 API（offset 40）"
+  },
+  {
+   "id": "W053",
+   "workName": "十万个冷笑话",
+   "year": 2014,
+   "workTypeDesc": "电影",
+   "roles": [
+    "总策划"
+   ],
+   "roleTypeDesc": "总策划",
+   "score": 8.1,
+   "boxDesc": "1.19亿",
+   "box_yi": 1.19,
+   "pubTimeDesc": "2014-12-31中国大陆上映",
+   "workCategoryDesc": "动画,喜剧,奇幻",
+   "maoyanId": 246067,
+   "maoyanUrl": "https://maoyan.com/films/246067",
+   "source": "猫眼专业版个人作品页 API（offset 40）"
+  },
+  {
+   "id": "W054",
+   "workName": "单身男女2",
+   "year": 2014,
+   "workTypeDesc": "电影",
+   "roles": [
+    "监制"
+   ],
+   "roleTypeDesc": "监制",
+   "score": 8.3,
+   "boxDesc": "1.98亿",
+   "box_yi": 1.98,
+   "pubTimeDesc": "2014-11-11中国大陆上映",
+   "workCategoryDesc": "喜剧,爱情",
+   "maoyanId": 78456,
+   "maoyanUrl": "https://maoyan.com/films/78456",
+   "source": "猫眼专业版个人作品页 API（offset 40）"
+  },
+  {
+   "id": "W055",
+   "workName": "魁拔Ⅲ战神崛起",
+   "year": 2014,
+   "workTypeDesc": "电影",
+   "roles": [
+    "监制"
+   ],
+   "roleTypeDesc": "监制",
+   "score": 9.4,
+   "boxDesc": "2490.6万",
+   "box_yi": 0.2491,
+   "pubTimeDesc": "2014-10-01中国大陆上映",
+   "workCategoryDesc": "动作,动画,奇幻",
+   "maoyanId": 78018,
+   "maoyanUrl": "https://maoyan.com/films/78018",
+   "source": "猫眼专业版个人作品页 API（offset 40）"
+  },
+  {
+   "id": "W056",
+   "workName": "催眠大师",
+   "year": 2014,
+   "workTypeDesc": "电影",
+   "roles": [
+    "监制"
+   ],
+   "roleTypeDesc": "监制",
+   "score": 8.9,
+   "boxDesc": "2.73亿",
+   "box_yi": 2.73,
+   "pubTimeDesc": "2014-04-29中国大陆上映",
+   "workCategoryDesc": "剧情,惊悚,悬疑",
+   "maoyanId": 78672,
+   "maoyanUrl": "https://maoyan.com/films/78672",
+   "source": "猫眼专业版个人作品页 API（offset 40）"
+  },
+  {
+   "id": "W057",
+   "workName": "北京爱情故事",
+   "year": 2014,
+   "workTypeDesc": "电影",
+   "roles": [
+    "监制"
+   ],
+   "roleTypeDesc": "监制",
+   "score": 8,
+   "boxDesc": "4.06亿",
+   "box_yi": 4.06,
+   "pubTimeDesc": "2014-02-14中国大陆上映",
+   "workCategoryDesc": "爱情",
+   "maoyanId": 78324,
+   "maoyanUrl": "https://maoyan.com/films/78324",
+   "source": "猫眼专业版个人作品页 API（offset 40）"
+  },
+  {
+   "id": "W058",
+   "workName": "警察故事2013",
+   "year": 2013,
+   "workTypeDesc": "电影",
+   "roles": [
+    "总制片人"
+   ],
+   "roleTypeDesc": "总制片人",
+   "score": 8,
+   "boxDesc": "5.34亿",
+   "box_yi": 5.34,
+   "pubTimeDesc": "2013-12-24中国大陆上映",
+   "workCategoryDesc": "剧情,动作",
+   "maoyanId": 77192,
+   "maoyanUrl": "https://maoyan.com/films/77192",
+   "source": "猫眼专业版个人作品页 API（offset 40）"
+  },
+  {
+   "id": "W059",
+   "workName": "月满轩尼诗",
+   "year": 2010,
+   "workTypeDesc": "电影",
+   "roles": [
+    "监制",
+    "制片人"
+   ],
+   "roleTypeDesc": "监制 / 制片人",
+   "score": 6.9,
+   "boxDesc": "1755.6万",
+   "box_yi": 0.1756,
+   "pubTimeDesc": "2010-04-02中国大陆上映",
+   "workCategoryDesc": "爱情",
+   "maoyanId": 246557,
+   "maoyanUrl": "https://maoyan.com/films/246557",
+   "source": "猫眼专业版个人作品页 API（offset 40）"
+  },
+  {
+   "id": "W060",
+   "workName": "苏乞儿",
+   "year": 2010,
+   "workTypeDesc": "电影",
+   "roles": [
+    "监制"
+   ],
+   "roleTypeDesc": "监制",
+   "score": 5.2,
+   "boxDesc": "4897.0万",
+   "box_yi": 0.4897,
+   "pubTimeDesc": "2010-02-09中国大陆上映",
+   "workCategoryDesc": "动作",
+   "maoyanId": 20,
+   "maoyanUrl": "https://maoyan.com/films/20",
+   "source": "猫眼专业版个人作品页 API（offset 40）"
+  },
+  {
+   "id": "W061",
+   "workName": "亲密",
+   "year": 2008,
+   "workTypeDesc": "电影",
+   "roles": [
+    "监制",
+    "制片人"
+   ],
+   "roleTypeDesc": "监制 / 制片人",
+   "score": 6,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "2008-10-26中国香港上映",
+   "workCategoryDesc": "剧情,爱情",
+   "maoyanId": 45040,
+   "maoyanUrl": "https://maoyan.com/films/45040",
+   "source": "猫眼专业版个人作品页 API（offset 60）"
+  },
+  {
+   "id": "W062",
+   "workName": "保持通话",
+   "year": 2008,
+   "workTypeDesc": "电影",
+   "roles": [
+    "执行监制"
+   ],
+   "roleTypeDesc": "执行监制",
+   "score": 7.7,
+   "boxDesc": "5548.5万",
+   "box_yi": 0.5548,
+   "pubTimeDesc": "2008-09-25中国大陆上映",
+   "workCategoryDesc": "悬疑,动作,犯罪",
+   "maoyanId": 901,
+   "maoyanUrl": "https://maoyan.com/films/901",
+   "source": "猫眼专业版个人作品页 API（offset 60）"
+  },
+  {
+   "id": "W063",
+   "workName": "男儿本色",
+   "year": 2007,
+   "workTypeDesc": "电影",
+   "roles": [
+    "策划",
+    "其他"
+   ],
+   "roleTypeDesc": "策划 / 其他",
+   "score": 6.8,
+   "boxDesc": "3400.2万",
+   "box_yi": 0.34,
+   "pubTimeDesc": "2007-07-19中国大陆上映",
+   "workCategoryDesc": "动作,犯罪",
+   "maoyanId": 29081,
+   "maoyanUrl": "https://maoyan.com/films/29081",
+   "source": "猫眼专业版个人作品页 API（offset 60）"
+  },
+  {
+   "id": "W064",
+   "workName": "父子",
+   "year": 2006,
+   "workTypeDesc": "电影",
+   "roles": [
+    "副导演",
+    "策划"
+   ],
+   "roleTypeDesc": "副导演 / 策划",
+   "score": 6.8,
+   "boxDesc": "100.0万",
+   "box_yi": 0.01,
+   "pubTimeDesc": "2006-12-01中国大陆上映",
+   "workCategoryDesc": "剧情,家庭",
+   "maoyanId": 18893,
+   "maoyanUrl": "https://maoyan.com/films/18893",
+   "source": "猫眼专业版个人作品页 API（offset 60）"
+  },
+  {
+   "id": "W065",
+   "workName": "三岔口",
+   "year": 2005,
+   "workTypeDesc": "电影",
+   "roles": [
+    "策划",
+    "其他"
+   ],
+   "roleTypeDesc": "策划 / 其他",
+   "score": 6.7,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "2005-04-28中国香港上映",
+   "workCategoryDesc": "动作,犯罪,剧情",
+   "maoyanId": 744,
+   "maoyanUrl": "https://maoyan.com/films/744",
+   "source": "猫眼专业版个人作品页 API（offset 60）"
+  },
+  {
+   "id": "W066",
+   "workName": "神经侠侣",
+   "year": 2005,
+   "workTypeDesc": "电影",
+   "roles": [
+    "策划",
+    "其他"
+   ],
+   "roleTypeDesc": "策划 / 其他",
+   "score": 6.7,
+   "boxDesc": "261",
+   "box_yi": 0.0,
+   "pubTimeDesc": "2005-01-14中国香港上映",
+   "workCategoryDesc": "动作",
+   "maoyanId": 13801,
+   "maoyanUrl": "https://maoyan.com/films/13801",
+   "source": "猫眼专业版个人作品页 API（offset 60）"
+  },
+  {
+   "id": "W067",
+   "workName": "阿孖有难",
+   "year": 2004,
+   "workTypeDesc": "电影",
+   "roles": [
+    "策划"
+   ],
+   "roleTypeDesc": "策划",
+   "score": 6.2,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "2004-11-18中国香港上映",
+   "workCategoryDesc": "喜剧,犯罪",
+   "maoyanId": 236581,
+   "maoyanUrl": "https://maoyan.com/films/236581",
+   "source": "猫眼专业版个人作品页 API（offset 60）"
+  },
+  {
+   "id": "W068",
+   "workName": "死亡写真",
+   "year": 2004,
+   "workTypeDesc": "电影",
+   "roles": [
+    "策划",
+    "其他"
+   ],
+   "roleTypeDesc": "策划 / 其他",
+   "score": 6.7,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "2004-11-04中国香港上映",
+   "workCategoryDesc": "恐怖",
+   "maoyanId": 13574,
+   "maoyanUrl": "https://maoyan.com/films/13574",
+   "source": "猫眼专业版个人作品页 API（offset 60）"
+  },
+  {
+   "id": "W069",
+   "workName": "冲锋陷阵",
+   "year": 2004,
+   "workTypeDesc": "电影",
+   "roles": [
+    "策划",
+    "其他"
+   ],
+   "roleTypeDesc": "策划 / 其他",
+   "score": 6.2,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "2004-06-24中国香港上映",
+   "workCategoryDesc": "剧情,动作,犯罪",
+   "maoyanId": 9617,
+   "maoyanUrl": "https://maoyan.com/films/9617",
+   "source": "猫眼专业版个人作品页 API（offset 60）"
+  },
+  {
+   "id": "W070",
+   "workName": "旺角黑夜",
+   "year": 2004,
+   "workTypeDesc": "电影",
+   "roles": [
+    "策划",
+    "其他"
+   ],
+   "roleTypeDesc": "策划 / 其他",
+   "score": 7.2,
+   "boxDesc": "400.4万",
+   "box_yi": 0.04,
+   "pubTimeDesc": "2004-05-20中国香港上映",
+   "workCategoryDesc": "爱情,动作,犯罪",
+   "maoyanId": 13938,
+   "maoyanUrl": "https://maoyan.com/films/13938",
+   "source": "猫眼专业版个人作品页 API（offset 60）"
+  },
+  {
+   "id": "W071",
+   "workName": "见习黑玫瑰",
+   "year": 2004,
+   "workTypeDesc": "电影",
+   "roles": [
+    "策划",
+    "其他"
+   ],
+   "roleTypeDesc": "策划 / 其他",
+   "score": 5.8,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "2004-02中国香港上映",
+   "workCategoryDesc": "喜剧,动作",
+   "maoyanId": 232209,
+   "maoyanUrl": "https://maoyan.com/films/232209",
+   "source": "猫眼专业版个人作品页 API（offset 60）"
+  },
+  {
+   "id": "W072",
+   "workName": "男上女下",
+   "year": 2004,
+   "workTypeDesc": "电影",
+   "roles": [
+    "策划",
+    "其他"
+   ],
+   "roleTypeDesc": "策划 / 其他",
+   "score": 6,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "2004-02-26中国香港上映",
+   "workCategoryDesc": "喜剧,爱情",
+   "maoyanId": 13414,
+   "maoyanUrl": "https://maoyan.com/films/13414",
+   "source": "猫眼专业版个人作品页 API（offset 60）"
+  },
+  {
+   "id": "W073",
+   "workName": "安娜与武林",
+   "year": 2003,
+   "workTypeDesc": "电影",
+   "roles": [
+    "策划",
+    "其他"
+   ],
+   "roleTypeDesc": "策划 / 其他",
+   "score": 5.1,
+   "boxDesc": "100.0万",
+   "box_yi": 0.01,
+   "pubTimeDesc": "2003-12-24中国大陆上映",
+   "workCategoryDesc": "喜剧,爱情,动作",
+   "maoyanId": 13485,
+   "maoyanUrl": "https://maoyan.com/films/13485",
+   "source": "猫眼专业版个人作品页 API（offset 60）"
+  },
+  {
+   "id": "W074",
+   "workName": "古宅心慌慌",
+   "year": 2003,
+   "workTypeDesc": "电影",
+   "roles": [
+    "策划",
+    "其他"
+   ],
+   "roleTypeDesc": "策划 / 其他",
+   "score": 5.6,
+   "boxDesc": "700.0万",
+   "box_yi": 0.07,
+   "pubTimeDesc": "2003-10-28中国大陆上映",
+   "workCategoryDesc": "喜剧,恐怖,惊悚",
+   "maoyanId": 13453,
+   "maoyanUrl": "https://maoyan.com/films/13453",
+   "source": "猫眼专业版个人作品页 API（offset 60）"
+  },
+  {
+   "id": "W075",
+   "workName": "心寒",
+   "year": 2003,
+   "workTypeDesc": "电影",
+   "roles": [
+    "其他"
+   ],
+   "roleTypeDesc": "其他",
+   "score": 5.6,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "2003-09-04中国香港上映",
+   "workCategoryDesc": "惊悚",
+   "maoyanId": 7966,
+   "maoyanUrl": "https://maoyan.com/films/7966",
+   "source": "猫眼专业版个人作品页 API（offset 60）"
+  },
+  {
+   "id": "W076",
+   "workName": "双雄",
+   "year": 2003,
+   "workTypeDesc": "电影",
+   "roles": [
+    "制片人",
+    "其他"
+   ],
+   "roleTypeDesc": "制片人 / 其他",
+   "score": 6.4,
+   "boxDesc": "1300.0万",
+   "box_yi": 0.13,
+   "pubTimeDesc": "2003-08-05中国大陆上映",
+   "workCategoryDesc": "动作,爱情",
+   "maoyanId": 13147,
+   "maoyanUrl": "https://maoyan.com/films/13147",
+   "source": "猫眼专业版个人作品页 API（offset 60）"
+  },
+  {
+   "id": "W077",
+   "workName": "赌侠之人定胜天",
+   "year": 2003,
+   "workTypeDesc": "电影",
+   "roles": [
+    "编剧",
+    "其他"
+   ],
+   "roleTypeDesc": "编剧 / 其他",
+   "score": 5.8,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "2003-06-04中国香港上映",
+   "workCategoryDesc": "喜剧",
+   "maoyanId": 19928,
+   "maoyanUrl": "https://maoyan.com/films/19928",
+   "source": "猫眼专业版个人作品页 API（offset 60）"
+  },
+  {
+   "id": "W078",
+   "workName": "险角",
+   "year": 2001,
+   "workTypeDesc": "电影",
+   "roles": [
+    "编剧"
+   ],
+   "roleTypeDesc": "编剧",
+   "score": 7.6,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "2001-09-20中国大陆上映",
+   "workCategoryDesc": "动作",
+   "maoyanId": 222385,
+   "maoyanUrl": "https://maoyan.com/films/222385",
+   "source": "猫眼专业版个人作品页 API（offset 60）"
+  },
+  {
+   "id": "W079",
+   "workName": "不死心灵",
+   "year": 2001,
+   "workTypeDesc": "电影",
+   "roles": [
+    "导演",
+    "编剧"
+   ],
+   "roleTypeDesc": "导演 / 编剧",
+   "score": 7.5,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "2001-01-01中国大陆上映",
+   "workCategoryDesc": "爱情",
+   "maoyanId": 39732,
+   "maoyanUrl": "https://maoyan.com/films/39732",
+   "source": "猫眼专业版个人作品页 API（offset 60）"
+  },
+  {
+   "id": "W080",
+   "workName": "2030剧场梦的宫殿",
+   "year": 2000,
+   "workTypeDesc": "电影",
+   "roles": [
+    "导演"
+   ],
+   "roleTypeDesc": "导演",
+   "score": 0,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "2000中国香港上映",
+   "workCategoryDesc": "",
+   "maoyanId": 1261088,
+   "maoyanUrl": "https://maoyan.com/films/1261088",
+   "source": "猫眼专业版个人作品页 API（offset 60）"
+  },
+  {
+   "id": "W081",
+   "workName": "雇佣兵",
+   "year": 2000,
+   "workTypeDesc": "电影",
+   "roles": [
+    "编剧"
+   ],
+   "roleTypeDesc": "编剧",
+   "score": 5.8,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "2000-10-12中国香港上映",
+   "workCategoryDesc": "动作",
+   "maoyanId": 659744,
+   "maoyanUrl": "https://maoyan.com/films/659744",
+   "source": "猫眼专业版个人作品页 API（offset 80）"
+  },
+  {
+   "id": "W082",
+   "workName": "杀人渡假屋",
+   "year": 2000,
+   "workTypeDesc": "电影",
+   "roles": [
+    "编剧"
+   ],
+   "roleTypeDesc": "编剧",
+   "score": 4.5,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "2000-05-18中国香港上映",
+   "workCategoryDesc": "悬疑,恐怖",
+   "maoyanId": 456256,
+   "maoyanUrl": "https://maoyan.com/films/456256",
+   "source": "猫眼专业版个人作品页 API（offset 80）"
+  },
+  {
+   "id": "W083",
+   "workName": "生人勿近之邪花",
+   "year": 2000,
+   "workTypeDesc": "电影",
+   "roles": [
+    "编剧"
+   ],
+   "roleTypeDesc": "编剧",
+   "score": 5.1,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "2000-03-24中国香港上映",
+   "workCategoryDesc": "恐怖",
+   "maoyanId": 227018,
+   "maoyanUrl": "https://maoyan.com/films/227018",
+   "source": "猫眼专业版个人作品页 API（offset 80）"
+  },
+  {
+   "id": "W084",
+   "workName": "制服诱惑2：地下法庭",
+   "year": 2000,
+   "workTypeDesc": "电影",
+   "roles": [
+    "编剧"
+   ],
+   "roleTypeDesc": "编剧",
+   "score": 4.7,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "2000-03-10中国香港上映",
+   "workCategoryDesc": "剧情,动作,恐怖",
+   "maoyanId": 1362313,
+   "maoyanUrl": "https://maoyan.com/films/1362313",
+   "source": "猫眼专业版个人作品页 API（offset 80）"
+  },
+  {
+   "id": "W085",
+   "workName": "暴力刑警",
+   "year": 2000,
+   "workTypeDesc": "电影",
+   "roles": [
+    "编剧"
+   ],
+   "roleTypeDesc": "编剧",
+   "score": 6.1,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "2000-01-28中国大陆上映",
+   "workCategoryDesc": "动作,惊悚,犯罪",
+   "maoyanId": 216677,
+   "maoyanUrl": "https://maoyan.com/films/216677",
+   "source": "猫眼专业版个人作品页 API（offset 80）"
+  },
+  {
+   "id": "W086",
+   "workName": "特警新人类",
+   "year": 1999,
+   "workTypeDesc": "电影",
+   "roles": [
+    "副导演"
+   ],
+   "roleTypeDesc": "副导演",
+   "score": 6.6,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "1999-06-18中国香港上映",
+   "workCategoryDesc": "动作",
+   "maoyanId": 6585,
+   "maoyanUrl": "https://maoyan.com/films/6585",
+   "source": "猫眼专业版个人作品页 API（offset 80）"
+  },
+  {
+   "id": "W087",
+   "workName": "监狱风云之少年犯",
+   "year": 1999,
+   "workTypeDesc": "电影",
+   "roles": [
+    "副导演"
+   ],
+   "roleTypeDesc": "副导演",
+   "score": 5.7,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "1999-01-01中国大陆上映",
+   "workCategoryDesc": "犯罪,剧情",
+   "maoyanId": 43944,
+   "maoyanUrl": "https://maoyan.com/films/43944",
+   "source": "猫眼专业版个人作品页 API（offset 80）"
+  },
+  {
+   "id": "W088",
+   "workName": "我是谁",
+   "year": 1998,
+   "workTypeDesc": "电影",
+   "roles": [
+    "副导演"
+   ],
+   "roleTypeDesc": "副导演",
+   "score": 8.1,
+   "boxDesc": "625",
+   "box_yi": 0.0,
+   "pubTimeDesc": "1998-01-17中国香港上映",
+   "workCategoryDesc": "冒险",
+   "maoyanId": 7458,
+   "maoyanUrl": "https://maoyan.com/films/7458",
+   "source": "猫眼专业版个人作品页 API（offset 80）"
+  },
+  {
+   "id": "W089",
+   "workName": "旺角大家姐",
+   "year": 1997,
+   "workTypeDesc": "电影",
+   "roles": [
+    "编剧"
+   ],
+   "roleTypeDesc": "编剧",
+   "score": 4.7,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "1997-10-17中国香港上映",
+   "workCategoryDesc": "喜剧,动作,恐怖",
+   "maoyanId": 303355,
+   "maoyanUrl": "https://maoyan.com/films/303355",
+   "source": "猫眼专业版个人作品页 API（offset 80）"
+  },
+  {
+   "id": "W090",
+   "workName": "情陷兰桂坊",
+   "year": 1996,
+   "workTypeDesc": "电影",
+   "roles": [
+    "制片人"
+   ],
+   "roleTypeDesc": "制片人",
+   "score": 0,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "1996中国香港上映",
+   "workCategoryDesc": "爱情,悬疑",
+   "maoyanId": 426720,
+   "maoyanUrl": "https://maoyan.com/films/426720",
+   "source": "猫眼专业版个人作品页 API（offset 80）"
+  },
+  {
+   "id": "W091",
+   "workName": "冲锋队之怒火街头",
+   "year": 1996,
+   "workTypeDesc": "电影",
+   "roles": [
+    "副导演"
+   ],
+   "roleTypeDesc": "副导演",
+   "score": 7.7,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "1996-06-25中国香港上映",
+   "workCategoryDesc": "动作,犯罪",
+   "maoyanId": 1554,
+   "maoyanUrl": "https://maoyan.com/films/1554",
+   "source": "猫眼专业版个人作品页 API（offset 80）"
+  },
+  {
+   "id": "W092",
+   "workName": "迷情特警",
+   "year": 1995,
+   "workTypeDesc": "电影",
+   "roles": [
+    "参演"
+   ],
+   "roleTypeDesc": "参演",
+   "score": 6.9,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "1995中国香港上映",
+   "workCategoryDesc": "动作",
+   "maoyanId": 339706,
+   "maoyanUrl": "https://maoyan.com/films/339706",
+   "source": "猫眼专业版个人作品页 API（offset 80）"
+  },
+  {
+   "id": "W093",
+   "workName": "救世神棍",
+   "year": 1995,
+   "workTypeDesc": "电影",
+   "roles": [
+    "副导演"
+   ],
+   "roleTypeDesc": "副导演",
+   "score": 6.9,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "1995-07-28中国香港上映",
+   "workCategoryDesc": "剧情,喜剧",
+   "maoyanId": 127752,
+   "maoyanUrl": "https://maoyan.com/films/127752",
+   "source": "猫眼专业版个人作品页 API（offset 80）"
+  },
+  {
+   "id": "W094",
+   "workName": "欢乐时光",
+   "year": 1995,
+   "workTypeDesc": "电影",
+   "roles": [
+    "副导演"
+   ],
+   "roleTypeDesc": "副导演",
+   "score": 7.1,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "1995-04-08中国香港上映",
+   "workCategoryDesc": "剧情,喜剧",
+   "maoyanId": 2861,
+   "maoyanUrl": "https://maoyan.com/films/2861",
+   "source": "猫眼专业版个人作品页 API（offset 80）"
+  },
+  {
+   "id": "W095",
+   "workName": "犯罪天才",
+   "year": 1994,
+   "workTypeDesc": "电影",
+   "roles": [
+    "其他"
+   ],
+   "roleTypeDesc": "其他",
+   "score": 6.6,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "1994中国香港上映",
+   "workCategoryDesc": "犯罪",
+   "maoyanId": 300319,
+   "maoyanUrl": "https://maoyan.com/films/300319",
+   "source": "猫眼专业版个人作品页 API（offset 80）"
+  },
+  {
+   "id": "W096",
+   "workName": "重案实录之惊天械劫案",
+   "year": 1994,
+   "workTypeDesc": "电影",
+   "roles": [
+    "其他"
+   ],
+   "roleTypeDesc": "其他",
+   "score": 6.7,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "1994中国香港上映",
+   "workCategoryDesc": "动作,犯罪",
+   "maoyanId": 300344,
+   "maoyanUrl": "https://maoyan.com/films/300344",
+   "source": "猫眼专业版个人作品页 API（offset 80）"
+  },
+  {
+   "id": "W097",
+   "workName": "龙虎新风云",
+   "year": 1994,
+   "workTypeDesc": "电影",
+   "roles": [
+    "副导演"
+   ],
+   "roleTypeDesc": "副导演",
+   "score": 6.7,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "1994-05-12中国香港上映",
+   "workCategoryDesc": "动作,犯罪",
+   "maoyanId": 10220,
+   "maoyanUrl": "https://maoyan.com/films/10220",
+   "source": "猫眼专业版个人作品页 API（offset 80）"
+  },
+  {
+   "id": "W098",
+   "workName": "重案实录之水箱藏尸",
+   "year": 1994,
+   "workTypeDesc": "电影",
+   "roles": [
+    "其他"
+   ],
+   "roleTypeDesc": "其他",
+   "score": 5.9,
+   "boxDesc": "",
+   "box_yi": 0.0,
+   "pubTimeDesc": "1994-01-01中国大陆上映",
+   "workCategoryDesc": "犯罪",
+   "maoyanId": 51568,
+   "maoyanUrl": "https://maoyan.com/films/51568",
+   "source": "猫眼专业版个人作品页 API（offset 80）"
+  }
+ ],
+ "total_box_yi_official": 349.99,
+ "total_box_yi_sum_of_listed": 349.8,
+ "total_box_note": "猫眼人物页口径 totalBoxDesc=349.99亿；逐片 boxDesc 四舍五入后求和为349.80亿，两者差异来自单片票房显示精度。"
+}
